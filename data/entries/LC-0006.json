@@ -1,0 +1,107 @@
+{
+  "schema": 2,
+  "id": "LC-0006",
+  "revision": 2,
+  "field": "neuroscience",
+  "topic": "epilepsy",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0925"
+  ],
+  "sources": [
+    "29311566",
+    "33556620",
+    "39052924"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "Founding edition"
+    },
+    {
+      "revision": 2,
+      "date": "2026-12-19",
+      "change": "Added an English search record and updated the public format."
+    }
+  ],
+  "en": {
+    "area": "Epilepsy",
+    "title": "Can the same seizure risk conceal opposite responses?",
+    "claim": "Within the same person and stimulation site, a fixed stimulation contrast has opposite effects on subsequent seizure probability depending on whether estimated risk is rising or falling through the same level.",
+    "stakes": "If two paths through the same risk level lead to opposite treatment effects, a single risk score discards information needed to understand the system. A more accurate forecast alone would not prove this.",
+    "credit": "Baud and colleagues [1] showed that seizures favor the rising phase of multiday rhythms. Chiang and colleagues [2,3] linked stimulation effects to risk state and localization. Both phase-dependent seizure occurrence and state-dependent stimulation therefore have clear precedents.",
+    "gap": "The stronger claim requires a sign reversal in the intervention contrast at the same calibrated risk. A rising trajectory can predict more seizures even when stimulation has no effect at all.",
+    "test": "First audit archived recordings for overlap in both exposure conditions within each trajectory. Freeze a past-only risk estimator. Match absolute risk, circadian and multiday phase, recent seizures, medication changes and detection settings. Compare independently adjudicated events in the next 24 hours. Test a stimulation-by-slope interaction in held-out patients, accounting for repeated windows. Only an appropriately governed randomized contrast can resolve treatment assignment bias.",
+    "defeat": "Reject the reversal if both within-trajectory effects are demonstrably in the same direction, even if their magnitudes differ. No overlap, detector drift or use of future data invalidates the test. This entry does not prescribe device settings.",
+    "invite": "A useful first contribution is an overlap audit with anonymized counts by person, site and phase. Suppress small cells and keep patient streams in controlled environments."
+  },
+  "collection": "Founding questions",
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"seizure\" AND TITLE_ABS:\"trajectory\" AND TITLE_ABS:\"responsive\" AND TITLE_ABS:\"stimulation\")",
+      "hits": 3,
+      "sample": [
+        "41795252",
+        "32384279",
+        "27158578"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"neurostimulation\" AND (TITLE_ABS:\"seizure\" OR TITLE_ABS:\"phase\"))",
+      "hits": 840,
+      "sample": [
+        "42646503",
+        "42302539",
+        "42805055",
+        "42396599",
+        "43109750",
+        "42873957",
+        "43118430",
+        "41882456",
+        "42887034",
+        "42823002",
+        "43207501",
+        "42462375",
+        "41863185",
+        "43089246",
+        "41780246",
+        "42537226",
+        "42030518",
+        "43110455"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"neurostimulation\" AND (TITLE_ABS:\"seizure\" AND TITLE_ABS:\"phase\"))",
+      "hits": 27,
+      "sample": [
+        "42823002",
+        "40481521",
+        "41105471",
+        "37979654",
+        "41805278",
+        "39378517",
+        "40398519",
+        "39154302",
+        "42530840",
+        "40053323",
+        "37796038",
+        "38371112",
+        "36266536",
+        "37060170",
+        "35352349",
+        "36809846",
+        "36029267",
+        "34133746"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this catalog by version and entry ID. Please cite original investigators for the underlying science."
+title: "Living Conjectures — Neuroscience Research Catalog"
+type: dataset
+authors:
+  - name: "Living Conjectures contributors"
+version: "0.2.0"
+date-released: 2026-12-19
+license: CC-BY-4.0
+keywords:
+  - neuroscience
+  - pharmacology
+  - falsifiability
+  - open science

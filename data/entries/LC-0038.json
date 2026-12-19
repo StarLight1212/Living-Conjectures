@@ -1,0 +1,80 @@
+{
+  "schema": 2,
+  "id": "LC-0038",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurodegeneration, glia and myelin",
+  "topic": "microglial-mechanobiology",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0723"
+  ],
+  "sources": [
+    "35706029",
+    "36368316",
+    "27209302",
+    "40407225"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Microglial mechanobiology",
+    "title": "Must PIEZO1 recruit TFEB to make plaque mechanosensing protective?",
+    "claim": "Sustained PIEZO1 activation around stiff amyloid will reduce neuritic injury only when calcium signalling drives TFEB nuclear entry and lysosomal expansion. Without TFEB, uptake and plaque compaction will increase transiently while undegraded amyloid and oxidative stress accumulate.",
+    "stakes": "This separates productive mechanosensing from phagocytic overload and tests whether plaque reduction alone is an adequate mechanistic endpoint.",
+    "gap": "PIEZO1 studies measured uptake, compaction or bulk lysosomal activity but did not establish TFEB necessity. A rival model assigns protection entirely to calcium-dependent migration and phagocytosis, independent of degradative capacity.",
+    "credit": "Jäntti [1] showed PIEZO1 activation enhanced human microglial phagocytosis, lysosomal activity and amyloid clearance. Hu [2] established stiffness sensing, microglial clustering and plaque compaction in 5xFAD mice. Bao [3] showed TFEB increased lysosomal biogenesis and fibrillar amyloid degradation without increasing initial uptake. Liu [4] found that stiff amyloid could impair phagocytosis through oxidative stress. This makes membrane injury a competing explanation.",
+    "test": "Cross microglia-specific Piezo1 activation with inducible Tfeb loss in 5xFAD mice and donor-balanced human microglia-neuron cultures containing stiffness-matched amyloid matrices. Measure TFEB nuclear localisation, lysosome number, pulse-chase amyloid degradation, plaque compaction, extracellular ROS and neurite integrity at prespecified early and late times. Include Piezo1 loss, TFEB rescue and equal-uptake controls. Blind image segmentation and analyse every sampled plaque within a preregistered size range. Use donors or animals as independent replicates and model nested observations.",
+    "defeat": "Protection despite absent TFEB nuclear entry and unchanged degradation would refute the proposed gate. Increased uptake without late injury data would be inconclusive, as would TFEB loss that independently eliminates microglial survival.",
+    "invite": "Replicate with longitudinal plaque-level uptake, degradation, ROS and neurite measurements under microglial TFEB perturbation."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"PIEZO1\" AND TITLE_ABS:\"TFEB\" AND TITLE_ABS:\"amyloid\" AND TITLE_ABS:\"microglia\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"plaque\" AND (TITLE_ABS:\"stiffness\" OR TITLE_ABS:\"lysosomal\" OR TITLE_ABS:\"clearance\"))",
+      "hits": 3118,
+      "sample": [
+        "43052627",
+        "43046855",
+        "42741516",
+        "43050315",
+        "42784273",
+        "42357312",
+        "43177348",
+        "43144384",
+        "43124189",
+        "42741981",
+        "43041152",
+        "42954748",
+        "41749460",
+        "43132855",
+        "40789170",
+        "42893206",
+        "42875556",
+        "43159946"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"plaque\" AND (TITLE_ABS:\"stiffness\" AND TITLE_ABS:\"lysosomal\" AND TITLE_ABS:\"clearance\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}

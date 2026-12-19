@@ -1,0 +1,89 @@
+{
+  "schema": 2,
+  "id": "LC-0013",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sensory coding and perception",
+  "topic": "inferotemporal-prediction",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0214"
+  ],
+  "sources": [
+    "28424293",
+    "25232116",
+    "35780398"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "inferotemporal prediction",
+    "title": "Does macaque TE encode signed visual prediction errors?",
+    "claim": "After adaptation-matched training on bidirectional image transitions, macaque TE population axes will encode feature-signed errors whose direction reverses with the transition matrix, rather than a uniform response increase for improbable images or suppression of predicted images.",
+    "stakes": "This separates signed predictive coding from unsigned novelty, expectation suppression, and short-history adaptation in a cortical stage central to invariant object recognition.",
+    "gap": "The specific test is a reversal along a fixed feature axis after matching repetition history. Unsigned salience predicts common-direction modulation, whereas signed coding predicts transition-dependent reversals.",
+    "credit": "Ramachandran [1] found strong prediction suppression but limited surprise enhancement in macaque TE and interpreted the modulation as unsigned. Kaliukhovich [2] found no deviant boost beyond an equiprobable control, supporting short-history adaptation. Esmailpour [3] found sequence-violation responses in IT and VLPFC, with the IT increase occurring earlier, but did not test feature-signed errors.",
+    "test": "Train macaques on opposing probabilistic transitions along a continuous image-morph axis, then record TE responses to identical test images under each predictive context. Equalize image frequency, immediate repetition, reward, and task relevance with an equiprobable control. Use hierarchical inference with neurons nested within macaques. Define the coding axis on independent trials and test reversal on held-out transitions to guard against post hoc neuron grouping.",
+    "defeat": "Refutation requires reliable expectation modulation without held-out sign decoding or reversal after transition learning. Poor learning, insufficient tuning along the morph axis, or unstable recordings would leave the signed-error account unresolved rather than falsified.",
+    "invite": "Contribute adaptation-controlled TE datasets containing graded bidirectional transitions, neutral baselines, single-unit responses, and independently measured learning."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"inferotemporal\" AND TITLE_ABS:\"signed\" AND TITLE_ABS:\"prediction\" AND TITLE_ABS:\"error\")",
+      "hits": 1,
+      "sample": [
+        "28424293"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"visual\" AND (TITLE_ABS:\"expectation\" OR TITLE_ABS:\"adaptation\" OR TITLE_ABS:\"neurons\"))",
+      "hits": 32900,
+      "sample": [
+        "43165425",
+        "42532328",
+        "42940398",
+        "42986465",
+        "42998634",
+        "43062944",
+        "41605650",
+        "42065655",
+        "43079064",
+        "42848577",
+        "41167019",
+        "43022429",
+        "43001849",
+        "42709548",
+        "43185850",
+        "43065615",
+        "43195060",
+        "42896548"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"visual\" AND (TITLE_ABS:\"expectation\" AND TITLE_ABS:\"adaptation\" AND TITLE_ABS:\"neurons\"))",
+      "hits": 7,
+      "sample": [
+        "38905873",
+        "39187380",
+        "36864037",
+        "37524748",
+        "26518166",
+        "30468778",
+        "9704983"
+      ]
+    }
+  ]
+}

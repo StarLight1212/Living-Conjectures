@@ -1,0 +1,79 @@
+{
+  "schema": 2,
+  "id": "LC-0016",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sensory coding and perception",
+  "topic": "auditory-state-coding",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [],
+  "sources": [
+    "26074005",
+    "31721652",
+    "31820732"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "auditory state coding",
+    "title": "Does intermediate arousal suppress task-aligned auditory noise?",
+    "claim": "At intermediate pupil-linked arousal, auditory cortical populations will improve tone-in-noise decoding mainly by reducing noise covariance along the decision axis, while single-neuron frequency tuning remains stable and mean gain changes fail to predict performance.",
+    "stakes": "This identifies whether the classic arousal optimum is a population-noise computation or merely a consequence of excitability, tuning changes, movement, or engagement.",
+    "gap": "The cited work leaves open whether noise is selectively removed along a task decoder axis. Gain models predict mean-response mediation, whereas covariance geometry predicts improved decoding despite stable tuning.",
+    "credit": "McGinley [1] linked optimal mouse tone detection to intermediate arousal, stable hyperpolarization, stronger evoked responses, and reduced background activity. Schwartz [2] found pupil-linked excitability and variability changes in ferret A1 but largely stable tuning. Waschke [3] dissociated human auditory-cortical desynchronization from global arousal, with each showing a distinct inverted-U behavioural relationship.",
+    "test": "Record auditory cortical populations during tone-in-noise discrimination and passive replay while tracking pupil, locomotion, and task engagement. The unit is a simultaneously recorded population nested within animal. Partition trials by preregistered continuous arousal ranges and estimate tuning, mean gain, full noise covariance, and cross-validated decision-axis decoding on separate folds. Match movement and stimulus history across ranges, compare covariance-preserving surrogate populations, and test whether covariance changes mediate performance beyond gain without selecting neurons by arousal sensitivity.",
+    "defeat": "Refutation requires that tuning or mean gain fully accounts for intermediate-arousal decoding and behaviour while task-axis covariance remains unchanged across reliable recordings. Pupil contamination, sparse simultaneous populations, or residual movement imbalance would make covariance failure inconclusive.",
+    "invite": "Share simultaneous auditory-population, pupil, movement, stimulus, and choice data spanning passive and engaged states without neuron preselection."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"auditory\" AND TITLE_ABS:\"arousal\" AND TITLE_ABS:\"noise\" AND TITLE_ABS:\"covariance\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"pupil\" AND (TITLE_ABS:\"sensory\" OR TITLE_ABS:\"population\" OR TITLE_ABS:\"coding\"))",
+      "hits": 1323,
+      "sample": [
+        "42949978",
+        "42102204",
+        "42504837",
+        "42956257",
+        "42661134",
+        "41931609",
+        "42261644",
+        "41766078",
+        "41974988",
+        "41736856",
+        "42548155",
+        "42603511",
+        "43088052",
+        "42543826",
+        "41946847",
+        "43042663",
+        "42637559",
+        "42894816"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"pupil\" AND (TITLE_ABS:\"sensory\" AND TITLE_ABS:\"population\" AND TITLE_ABS:\"coding\"))",
+      "hits": 1,
+      "sample": [
+        "32997984"
+      ]
+    }
+  ]
+}

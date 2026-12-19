@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "LC-0032",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Antidepressant pharmacology and affective neuroscience",
+  "topic": "hippocampal-neurogenesis",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0613"
+  ],
+  "sources": [
+    "29162814",
+    "27066531",
+    "35551462"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "hippocampal neurogenesis",
+    "title": "Which cohort of young dentate neurons sustains ketamine effects in mice?",
+    "claim": "In stressed adult mice, ketamine’s day-7 to day-28 behavioural benefit requires recruitment of pre-existing immature dentate granule neurons, whereas progenitor proliferation after treatment contributes neither to the 24-hour response nor to later maintenance.",
+    "stakes": "This would replace a bulk-neurogenesis account with a cell-age-specific integration mechanism and determine whether sustained response is separable from generic TrkB-dependent plasticity.",
+    "gap": "A lasting change might require recruitment of a cohort already immature at treatment, or it might reflect plasticity in mature neurons. Separate birth date from recruitment time.",
+    "credit": "Ma [1] showed that TrkB-dependent progenitor differentiation supported sustained ketamine-like behavioural effects in mice. Soumier [2] found accelerated maturation of young neurons in corticosterone-treated rats, yet eliminating adult neurogenesis spared acute neophagia improvement and sustained effects were not causally isolated. Rawat [3] showed that adult-born immature granule-cell activity supports rapid ketamine effects in mice. The unknown is the age-specific contribution to persistence.",
+    "test": "In stressed adult mice, birth-date dentate granule cells and assign animals before behavioural testing to transient silencing of pre-existing immature neurons, newly generated neurons, mature granule cells, or matched sham control. The mouse is the unit. Measure blinded day-1, day-7, and day-28 behavioural endpoints alongside activity-dependent recruitment and dendritic integration. Prespecify exclusions and analyse every assigned animal to prevent selecting cohorts by acute response.",
+    "defeat": "Preserved day-7 and day-28 benefit despite verified silencing of pre-existing immature neurons would refute the claim. Failed silencing, broad hippocampal dysfunction, or loss of benefit in every neuronal control would be inconclusive rather than supportive.",
+    "invite": "Share birth-dated ketamine cohorts with longitudinal behaviour, cell recruitment, and blinded null results for independent replication."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND TITLE_ABS:\"immature\" AND TITLE_ABS:\"dentate\" AND TITLE_ABS:\"neurons\")",
+      "hits": 2,
+      "sample": [
+        "38413417",
+        "35551462"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND (TITLE_ABS:\"sustained\" OR TITLE_ABS:\"neurogenesis\" OR TITLE_ABS:\"behaviour\"))",
+      "hits": 1203,
+      "sample": [
+        "43012078",
+        "42995432",
+        "43190513",
+        "42704076",
+        "42981896",
+        "42215446",
+        "42877759",
+        "43198421",
+        "42932044",
+        "42908073",
+        "42663325",
+        "42557046",
+        "42340194",
+        "42941897",
+        "42995390",
+        "42906707",
+        "41633835",
+        "42232094"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND (TITLE_ABS:\"sustained\" AND TITLE_ABS:\"neurogenesis\" AND TITLE_ABS:\"behaviour\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}

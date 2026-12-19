@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "id": "LC-0031",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Depression interventions and behavioral learning",
+  "topic": "attention-value-learning",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [],
+  "sources": [
+    "33202263",
+    "32790036",
+    "25894440"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "attention value learning",
+    "title": "Must attention training generalise beyond rewarded faces to improve depression?",
+    "claim": "In major depression, gaze-contingent positive-attention training will improve symptoms only when learned attentional value transfers to unseen identities and naturalistic scenes, whereas large shifts confined to rewarded training faces will leave symptoms unchanged.",
+    "stakes": "This separates portable value learning from stimulus memorisation and could explain why attention-bias modification often changes laboratory gaze without differential clinical benefit.",
+    "gap": "Prior trials assessed average bias change, not whether cross-stimulus generalisation is the necessary intermediate outcome. The rival dose model predicts symptoms from total trained-face exposure regardless of transfer.",
+    "credit": "Woolridge [1] showed reward-based eye-tracking training shifted attention and emotional memory in major depression without improving mood over one week. Shamai-Leshem [2] reduced gaze to trained sad faces but found neither transfer to novel faces nor differential symptom benefit. Beevers [3] altered attention and control-network connectivity without differential symptom reduction.",
+    "test": "Randomise depressed adults to gaze-contingent training that rewards a valence rule across varied identities, stimulus-specific training with matched rewards and exposure, or sham feedback. The participant is the unit. Pre-register held-out identities and naturalistic scenes as the primary generalisation endpoint, followed by blinded clinician-rated depression. Match music, expectancy, fixation time, and task difficulty. Estimate whether randomised training changes symptoms through held-out transfer, using fixed eye-tracking quality thresholds and all randomised participants.",
+    "defeat": "Refutation requires symptom improvement despite absent held-out transfer, or equivalent transfer without symptom separation across arms. Excessive eye-tracking loss or failure of either active condition to change trained-stimulus gaze would be inconclusive.",
+    "invite": "Provide trial-level gaze coordinates for trained and unseen stimuli, reward timing, allocation, expectancy ratings, and blinded symptom assessments."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"gaze\" AND TITLE_ABS:\"reward\" AND TITLE_ABS:\"depression\" AND TITLE_ABS:\"generalization\")",
+      "hits": 1,
+      "sample": [
+        "37642177"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"attention\" AND (TITLE_ABS:\"bias\" OR TITLE_ABS:\"modification\" OR TITLE_ABS:\"depression\"))",
+      "hits": 50945,
+      "sample": [
+        "43155941",
+        "43063783",
+        "42730359",
+        "42015548",
+        "42743597",
+        "42143879",
+        "42472676",
+        "42998353",
+        "43126088",
+        "42600785",
+        "41052998",
+        "42996543",
+        "42270850",
+        "42315797",
+        "43106907",
+        "40646049",
+        "42679601",
+        "43097928"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"attention\" AND (TITLE_ABS:\"bias\" AND TITLE_ABS:\"modification\" AND TITLE_ABS:\"depression\"))",
+      "hits": 143,
+      "sample": [
+        "42743597",
+        "42472676",
+        "41052998",
+        "40646049",
+        "42679601",
+        "42247979",
+        "39725004",
+        "39870867",
+        "40312714",
+        "41254848",
+        "41492524",
+        "40242179",
+        "39384616",
+        "38101253",
+        "40867409",
+        "39582383",
+        "40174348",
+        "37965674"
+      ]
+    }
+  ]
+}

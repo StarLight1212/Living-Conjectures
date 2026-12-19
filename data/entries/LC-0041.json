@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "id": "LC-0041",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurodegeneration, glia and myelin",
+  "topic": "microglial-lipid-handling",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [],
+  "sources": [
+    "31902528",
+    "34424266",
+    "33349711"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Microglial lipid handling",
+    "title": "Must microglial lipid droplets form before cholesterol efflux restores myelin?",
+    "claim": "After demyelination, transient TREM2-dependent cholesteryl-ester droplets will protect phagocytes during peak myelin uptake, but successful remyelination will require their subsequent hydrolysis and ABCA1-mediated export. Preventing either the early buffer or late clearance will impair repair.",
+    "stakes": "This resolves whether lipid droplets are regenerative adaptations or pathological deposits and defines a falsifiable temporal switch in microglial cholesterol handling.",
+    "gap": "Existing studies perturb TREM2, esterification or efflux throughout injury. They cannot separate an obligatory early lipid buffer from the rival models that droplets are always harmful or always regenerative.",
+    "credit": "Nugent [1] showed TREM2-deficient microglia engulf myelin yet retain cholesteryl esters and fail chronic lipid adaptation. Gouna [2] found TREM2-dependent esterification and lipid-droplet formation necessary for inflammatory resolution and remyelination. Berghoff [3] established that microglial sterol synthesis and cholesterol disposal support acute lesion repair.",
+    "test": "In a lineage-restricted demyelination model, independently suppress microglial cholesterol esterification during peak debris uptake or droplet hydrolysis and ABCA1 export during resolution. Track labelled myelin cholesterol into droplets, extracellular acceptors and new myelin over time. Quantify microglial ER stress, debris clearance, oligodendrocyte differentiation and remyelinated axons per lesion. Use stage-swapped perturbations, TREM2-intact controls, blinded lesion sampling and prespecified inclusion independent of droplet abundance. Use donors or animals as independent replicates and model nested observations.",
+    "defeat": "Normal repair after blocking early droplet formation, or after preventing late droplet clearance despite verified target engagement, would refute the two-stage model. Failed repair accompanied by reduced initial phagocytosis would be mechanistically inconclusive.",
+    "invite": "Contribute time-resolved myelin-cholesterol tracing with microglial droplet turnover, efflux and remyelination endpoints."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"TREM2\" AND TITLE_ABS:\"lipid\" AND TITLE_ABS:\"droplets\" AND TITLE_ABS:\"remyelination\")",
+      "hits": 2,
+      "sample": [
+        "40260538",
+        "34424266"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"microglia\" AND (TITLE_ABS:\"cholesterol\" OR TITLE_ABS:\"efflux\" OR TITLE_ABS:\"myelin\"))",
+      "hits": 3143,
+      "sample": [
+        "42115623",
+        "43105249",
+        "43057636",
+        "42061524",
+        "42403013",
+        "40750890",
+        "43045846",
+        "42141417",
+        "43132041",
+        "43065446",
+        "42723606",
+        "42284980",
+        "43132924",
+        "41904522",
+        "43038560",
+        "42595239",
+        "43126193",
+        "42647457"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"microglia\" AND (TITLE_ABS:\"cholesterol\" AND TITLE_ABS:\"efflux\" AND TITLE_ABS:\"myelin\"))",
+      "hits": 17,
+      "sample": [
+        "42115623",
+        "43105249",
+        "40750890",
+        "42141417",
+        "39456234",
+        "42616848",
+        "40260538",
+        "42927732",
+        "39769453",
+        "39010173",
+        "33349711",
+        "36091018",
+        "37137522",
+        "33619376",
+        "32097464",
+        "22984598",
+        "25452166"
+      ]
+    }
+  ]
+}

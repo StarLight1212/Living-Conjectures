@@ -1,0 +1,97 @@
+{
+  "schema": 2,
+  "id": "LC-0042",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Receptors, synapses and ion channels",
+  "topic": "glutamate-transport",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0825"
+  ],
+  "sources": [
+    "19651762",
+    "24650590",
+    "23973312"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Glutamate transport",
+    "title": "Can spillover-gated EAAT2 preserve physiological plasticity?",
+    "claim": "At hippocampal synapses experiencing excessive glutamate spillover, activity-gated EAAT2 enhancement will reduce extrasynaptic NMDAR charge while preserving basal transmission, LTP, and LTD better than constitutive EAAT2 upregulation across mossy-fibre and Schaffer-collateral pathways.",
+    "stakes": "The result would decide whether transporter enhancement needs temporal gating to separate pathological spillover control from the glutamate transients required for learning.",
+    "gap": "Closest studies changed transporter abundance for days and produced opposing outcomes across baseline and deficient states. They did not test spillover-triggered uptake against the rival model that any EAAT2 gain necessarily truncates plasticity signals.",
+    "credit": "Omrani [1] found that constitutive GLT-1 upregulation impaired mossy-fibre LTD and reduced pathway-specific LTP in rodents. Matos-Ocasio [2] reported impaired hippocampal learning after ceftriaxone in rats. Yang [3] found that GLT-1 activation rescued excess glutamate, LTP, and memory in AQP4-deficient mice, defining a pathology-dependent benefit.",
+    "test": "In acute hippocampal preparations, compare a reversible high-glutamate-state EAAT2 gain, constitutive matched-average EAAT2 gain, inactive control, and untreated condition. Treat each recorded pathway within an animal as the unit while accounting for animal clustering. Quantify glutamate transients, synaptic versus extrasynaptic NMDAR charge, basal input-output relations, paired-pulse responses, LTP, and LTD in both pathways. Blind analysis, randomize condition order, and retain all recordings meeting prospectively fixed stability criteria.",
+    "defeat": "Refutation requires gated enhancement to reduce LTP or LTD as much as constitutive gain at matched spillover suppression, or to provide no extrasynaptic selectivity. Weak transporter engagement or unmatched glutamate clearance would remain inconclusive.",
+    "invite": "Contribute paired transporter-current, glutamate-imaging, and plasticity datasets spanning normal and high-spillover hippocampal states."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"EAAT2\" AND TITLE_ABS:\"spillover\" AND TITLE_ABS:\"synaptic\" AND TITLE_ABS:\"plasticity\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"GLT1\" AND (TITLE_ABS:\"glutamate\" OR TITLE_ABS:\"uptake\" OR TITLE_ABS:\"hippocampus\"))",
+      "hits": 389,
+      "sample": [
+        "41571516",
+        "43179654",
+        "42248219",
+        "41083599",
+        "42469218",
+        "38320997",
+        "39789409",
+        "41516045",
+        "42835035",
+        "42188628",
+        "42510830",
+        "39200176",
+        "42014991",
+        "39523054",
+        "39520654",
+        "42532181",
+        "39539157",
+        "41615986"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"GLT1\" AND (TITLE_ABS:\"glutamate\" AND TITLE_ABS:\"uptake\" AND TITLE_ABS:\"hippocampus\"))",
+      "hits": 17,
+      "sample": [
+        "35054778",
+        "33107813",
+        "26464063",
+        "25064054",
+        "26026592",
+        "26931569",
+        "23219577",
+        "17330863",
+        "19941959",
+        "14762132",
+        "12805317",
+        "19764483",
+        "11701760",
+        "19747495",
+        "10812213",
+        "11896154",
+        "7615037"
+      ]
+    }
+  ]
+}

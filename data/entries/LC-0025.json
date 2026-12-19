@@ -1,0 +1,85 @@
+{
+  "schema": 2,
+  "id": "LC-0025",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sleep, memory and dreaming",
+  "topic": "emotional-memory",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0424"
+  ],
+  "sources": [
+    "31303489",
+    "36921983",
+    "23123802"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Emotional memory",
+    "title": "Does cue-linked REM disruption selectively preserve emotional reactivity?",
+    "claim": "In healthy adults, brief arousal immediately following reactivation of a negative memory during REM will selectively preserve that item's next-day autonomic and amygdala reactivity, whereas equally frequent unpaired REM arousals will not.",
+    "stakes": "This would decide whether restless REM impairs emotional adaptation through memory-specific interruption or through a global loss of consolidated REM physiology.",
+    "gap": "Wassing did not isolate interruption within seconds of a specific reactivation from general REM fragmentation. The rival model predicts equivalent emotional consequences from paired and unpaired arousals.",
+    "credit": "Wassing [1] linked consolidated REM to overnight amygdala adaptation and showed memory-tagged odours amplified effects of restful or restless REM. Whitmore [2] found that cue-evoked sleep arousal selectively weakened reactivated spatial memories. Groch [3] reported REM-rich sleep preserved emotional tone despite enhanced emotional recognition, conflicting with universal depotentiation.",
+    "test": "Within each healthy participant, pair negative and neutral images with distinct sounds, then assign items before sleep to quiet REM cueing, cueing followed by verified brief arousal, unpaired arousal, or no cue. Use hierarchical inference with items nested within participants. Match arousal count and intensity across paired and unpaired conditions. Primary endpoints are next-day skin-conductance change, subjective arousal, recognition, and amygdala response. Preregister item allocation, exclude no condition selectively, and keep assessors blind.",
+    "defeat": "Refutation requires paired and unpaired arousals to produce equivalent item-level emotional changes while cue reactivation and arousal matching are verified. Null neural effects with unreliable cue processing would be inconclusive rather than evidence for global fragmentation.",
+    "invite": "Share item-level REM cue, arousal, autonomic, recognition, and imaging data from balanced paired-disruption replications."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"REM\" AND TITLE_ABS:\"reactivation\" AND TITLE_ABS:\"arousal\" AND TITLE_ABS:\"emotion\")",
+      "hits": 3,
+      "sample": [
+        "41089190",
+        "39884277",
+        "35331867"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"restless\" AND (TITLE_ABS:\"REM\" OR TITLE_ABS:\"amygdala\" OR TITLE_ABS:\"adaptation\"))",
+      "hits": 386,
+      "sample": [
+        "42308678",
+        "42044244",
+        "41963174",
+        "42613167",
+        "42945620",
+        "42726411",
+        "42891733",
+        "42341652",
+        "42731925",
+        "43128346",
+        "42991390",
+        "42754326",
+        "43113925",
+        "42609118",
+        "42083058",
+        "42325776",
+        "40652310",
+        "41825783"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"restless\" AND (TITLE_ABS:\"REM\" AND TITLE_ABS:\"amygdala\" AND TITLE_ABS:\"adaptation\"))",
+      "hits": 1,
+      "sample": [
+        "31303489"
+      ]
+    }
+  ]
+}

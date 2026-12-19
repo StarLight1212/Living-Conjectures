@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "id": "LC-0028",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Depression interventions and behavioral learning",
+  "topic": "reward-circuit-learning",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0517"
+  ],
+  "sources": [
+    "34157193",
+    "36669446",
+    "29540863"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "reward circuit learning",
+    "title": "Must intact frontostriatal coupling gate reward-learning rescue by rTMS?",
+    "claim": "Among depressed adults with anhedonia, connectivity-directed DLPFC stimulation will restore positive reward-prediction-error encoding before motivation only when baseline DLPFC-NAcc coupling can transmit the perturbation, whereas baseline RPE severity alone will not identify responders.",
+    "stakes": "This tests whether connectivity is a mechanistic gate for reward-learning change, rather than a convenient targeting correlate or a proxy for milder anhedonia.",
+    "gap": "The closest trial measured anticipation rather than computational RPE recovery and did not test connectivity as a prospective gate. A rival severity model predicts that baseline anhedonia, not coupling, explains differential change.",
+    "credit": "Wang [1] showed sham-controlled improvement in anticipatory anhedonia and reward-anticipation signals after connectivity-directed DLPFC-NAcc rTMS. Hadden [2] found that prefrontal stimulation did not reliably increase reward responsiveness, bounding generalisation. Kumar [3] demonstrated impaired striatal reward-prediction-error encoding and striatal-midbrain connectivity in unmedicated major depression.",
+    "test": "Randomise participants with major depression and anhedonia to connectivity-directed active stimulation, anatomically matched active-control targeting, or sham. Estimate baseline DLPFC-NAcc coupling and positive RPE from independent tasks. Repeat modelling after early sessions, at endpoint, and before motivation ratings. The participant is the unit and positive-RPE change is primary. Pre-register continuous connectivity interactions, equalise task reliability, blind analysts, and test the locked model in a second cohort to prevent threshold-driven subgroup discovery.",
+    "defeat": "Refutation requires comparable RPE recovery across weak and strong baseline coupling, or superior prediction by baseline symptom severity after reliability correction. A null interaction with unreliable connectivity or RPE estimates is only inconclusive.",
+    "invite": "Share trial-level reinforcement-learning data, target coordinates, sham status, connectivity maps, and temporally resolved motivation outcomes for external validation."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"anhedonia\" AND TITLE_ABS:\"rTMS\" AND TITLE_ABS:\"prediction\" AND TITLE_ABS:\"error\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"depression\" AND (TITLE_ABS:\"reward\" OR TITLE_ABS:\"circuit\" OR TITLE_ABS:\"connectivity\"))",
+      "hits": 10879,
+      "sample": [
+        "41825870",
+        "43050503",
+        "43198719",
+        "43186718",
+        "43036009",
+        "42830015",
+        "43199497",
+        "43187795",
+        "42489759",
+        "42334134",
+        "42340706",
+        "43155136",
+        "42702279",
+        "41146601",
+        "41950829",
+        "42977015",
+        "43138772",
+        "42014856"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"depression\" AND (TITLE_ABS:\"reward\" AND TITLE_ABS:\"circuit\" AND TITLE_ABS:\"connectivity\"))",
+      "hits": 65,
+      "sample": [
+        "41825870",
+        "43050503",
+        "43198719",
+        "43186718",
+        "41146601",
+        "42036560",
+        "41450012",
+        "41355453",
+        "41388386",
+        "39864168",
+        "41595570",
+        "39197547",
+        "40186642",
+        "39981264",
+        "37995807",
+        "40256320",
+        "37244065",
+        "40224590"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 2,
+  "id": "LC-0015",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sensory coding and perception",
+  "topic": "olfactory-coding",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [],
+  "sources": [
+    "30213885",
+    "29133907",
+    "21486768",
+    "41660261"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "olfactory coding",
+    "title": "Does fast sniffing expose recurrent olfactory normalization?",
+    "claim": "During fast natural sniff trains, mouse piriform cortex will retain cross-concentration odor identity after bulb primacy codes degrade, but this resilience will disappear when recurrent collateral output is suppressed, identifying cortical truncation rather than peripheral adaptation.",
+    "stakes": "The experiment would decide whether perceptual concentration invariance survives changing sampling dynamics through cortical recurrence or is inherited from an early, fixed primacy code.",
+    "gap": "Bolding tested concentration invariance without resolving rapidly changing sniff regimes, while Ghatpande stopped at receptor neurons. Peripheral adaptation predicts matched bulb and cortex failure, whereas recurrent normalization predicts selective cortical rescue.",
+    "credit": "Bolding [1] showed that piriform recurrent output recruits feedback inhibition, truncates late bulb input, and supports concentration-invariant decoding. Wilson [2] showed that early olfactory-bulb activity supports rapid concentration-invariant identity decisions. Ghatpande [3] found that high-frequency stimulation delays and degrades receptor-neuron responses, especially at high concentration, establishing a peripheral boundary for primacy coding. Li [4] showed improved bulb decoding across repeated breaths. The test must compare equally long sampling windows.",
+    "test": "Measure olfactory-bulb and piriform ensembles across the same odors, concentrations, and slow-to-fast sniff sequences, with recurrent collateral output intact or selectively suppressed. The unit is the odor-by-sniff episode nested within animal. Primary endpoints are held-out cross-concentration identity decoding and its degradation across successive sniffs. Match inhaled odor mass and inhalation waveform, decode equal neuron counts, include concentration decoding as a control, and define temporal windows independently to prevent choosing a favourable early epoch.",
+    "defeat": "The conjecture is refuted if piriform identity decoding deteriorates with bulb decoding during fast sniffing or remains invariant after recurrent output suppression. Unmatched nasal delivery, inadequate recurrent suppression, or decoder failure at slow sniffing would be inconclusive.",
+    "invite": "Contribute simultaneous bulb-piriform recordings with measured sniff waveforms, concentration series, recurrent-circuit controls, and trialwise identity behaviour."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"piriform\" AND TITLE_ABS:\"sniff\" AND TITLE_ABS:\"concentration\" AND TITLE_ABS:\"invariance\")",
+      "hits": 1,
+      "sample": [
+        "30213885"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"olfactory\" AND (TITLE_ABS:\"recurrent\" OR TITLE_ABS:\"identity\" OR TITLE_ABS:\"coding\"))",
+      "hits": 2950,
+      "sample": [
+        "42616897",
+        "42933237",
+        "42844362",
+        "42911221",
+        "41660261",
+        "42981382",
+        "43090533",
+        "43204296",
+        "42721124",
+        "42397924",
+        "42191931",
+        "42876888",
+        "42973033",
+        "42447109",
+        "42737247",
+        "43026639",
+        "42061264",
+        "41875150"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"olfactory\" AND (TITLE_ABS:\"recurrent\" AND TITLE_ABS:\"identity\" AND TITLE_ABS:\"coding\"))",
+      "hits": 2,
+      "sample": [
+        "29595470",
+        "30213885"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema": 2,
+  "id": "LC-0053",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurovascular coupling, interoception and aging",
+  "topic": "astroglial-fluid-transport",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q1019"
+  ],
+  "sources": [
+    "38532513",
+    "28826498",
+    "18495879"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Astroglial fluid transport",
+    "title": "Does AQP4 polarization control exit rather than parenchymal convection?",
+    "claim": "Loss of perivascular AQP4 polarization will reduce large-solute recovery in downstream CSF and lymphatic compartments while leaving extracellular-space-corrected local dispersion largely unchanged, indicating an exit bottleneck rather than AQP4-driven parenchymal convection.",
+    "stakes": "This separates water-channel-dependent clearance routing from bulk extracellular flow and changes how tracer-size effects should be interpreted in glymphatic models.",
+    "gap": "The closest size comparison measured disappearance from an injection site, not where solute went. A rival diffusion model predicts that altered extracellular volume and retention can mimic defective convective clearance.",
+    "credit": "Bojarskaite [1] found that Snta1 loss selectively reduced clearance of 500 kDa dextran but not mannitol in mice. Smith [2] observed size-dependent diffusion and no AQP4 requirement for tracer transport. Yao [3] showed that Aqp4 deletion enlarges extracellular volume without changing diffusion tortuosity.",
+    "test": "Compare wild-type, Snta1-deficient and Aqp4-deficient mice using co-delivered inert probes spanning molecular sizes. The mouse is the unit. Quantify local concentration profiles after correction for extracellular volume, recovery in CSF and cervical lymphatic compartments, and whole-brain mass balance. Match delivery volume and probe chemistry, verify total versus perivascular AQP4, blind compartment quantification and preregister recovery fractions so selective reporting of favourable regions cannot define clearance.",
+    "defeat": "The claim fails if polarization loss proportionally slows local dispersion and downstream recovery across sizes after extracellular-volume correction. Poor mass balance or genotype-dependent probe binding would make route attribution inconclusive.",
+    "invite": "Share quantitative tracer mass-balance datasets with matched local dispersion, CSF recovery and lymphatic recovery across AQP4 genotypes."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"AQP4\" AND TITLE_ABS:\"polarization\" AND TITLE_ABS:\"solute\" AND TITLE_ABS:\"clearance\")",
+      "hits": 15,
+      "sample": [
+        "42467855",
+        "42489971",
+        "42976640",
+        "43048073",
+        "42208357",
+        "42264186",
+        "42957838",
+        "42430835",
+        "40632813",
+        "38532513",
+        "39385254",
+        "38950712",
+        "40229887",
+        "28576566",
+        "25204284"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"astrocyte\" AND (TITLE_ABS:\"water\" OR TITLE_ABS:\"channel\" OR TITLE_ABS:\"transport\"))",
+      "hits": 2621,
+      "sample": [
+        "43038205",
+        "43193258",
+        "43206648",
+        "42844425",
+        "42541381",
+        "43049828",
+        "42502884",
+        "42996790",
+        "42779159",
+        "42694894",
+        "41503913",
+        "43085631",
+        "43185572",
+        "41480772",
+        "42340956",
+        "42560948",
+        "42104151",
+        "43166788"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"astrocyte\" AND (TITLE_ABS:\"water\" AND TITLE_ABS:\"channel\" AND TITLE_ABS:\"transport\"))",
+      "hits": 42,
+      "sample": [
+        "41503913",
+        "37279286",
+        "34975343",
+        "36078064",
+        "35133721",
+        "28906027",
+        "34128962",
+        "31156164",
+        "28978666",
+        "28258578",
+        "27313504",
+        "23277478",
+        "28206694",
+        "29072508",
+        "24996934",
+        "22250904",
+        "29326556",
+        "27242440"
+      ]
+    }
+  ]
+}

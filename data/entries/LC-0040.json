@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "id": "LC-0040",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurodegeneration, glia and myelin",
+  "topic": "remyelination-lipids",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0734"
+  ],
+  "sources": [
+    "37291151",
+    "34706227",
+    "33349711"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Remyelination lipids",
+    "title": "Is cholesterol sourcing governed by lesion state rather than elapsed time?",
+    "claim": "Remyelination will depend on astrocytic cholesterol when resolving Nrf2 activity permits oligodendrocyte survival, but shift toward neuronal cholesterol when glial lipid recycling remains defective and OPC proliferation becomes limiting, irrespective of chronological lesion age.",
+    "stakes": "This replaces a simple acute-to-chronic timetable with measurable lesion states that determine which cellular cholesterol source constrains repair.",
+    "gap": "Prior studies assigned sources using different lesion models and stages. They did not distinguish elapsed time from the rival state model based on Nrf2 resolution, lipid recycling and the survival-versus-proliferation bottleneck.",
+    "credit": "Molina-Gonzalez [1] showed astrocytic Nrf2 resolution and cholesterol production support regenerating oligodendrocyte survival after focal demyelination. Berghoff [2] established neuronal cholesterol synthesis as necessary for OPC proliferation in chronic mouse lesions. Berghoff [3] showed microglial post-squalene sterol synthesis and lipid handling govern acute repair.",
+    "test": "Across acute and chronic demyelination models, stratify lesions prospectively by astrocytic nuclear Nrf2, microglial cholesterol retention and OPC-to-oligodendrocyte composition rather than age alone. Use cell-specific isotope tracing and conditional cholesterol-synthesis loss in astrocytes, neurons or microglia. Primary endpoints are labelled sterol incorporation into new myelin, oligodendrocyte survival and OPC proliferation per lesion. Include age-matched lesions with divergent states, blinded lesion classification and complete analysis of prespecified anatomical regions. Use donors or animals as independent replicates and model nested observations.",
+    "defeat": "Chronological lesion age predicting source dependence after state variables are matched would refute the conjecture. Altered cell counts without traced cholesterol entering new myelin would be inconclusive, as would broad degeneration after source deletion.",
+    "invite": "Share source-resolved sterol tracing from lesions annotated for Nrf2 activity, lipid retention and oligodendrocyte-lineage state."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"cholesterol\" AND TITLE_ABS:\"source\" AND TITLE_ABS:\"remyelination\" AND TITLE_ABS:\"state\")",
+      "hits": 1,
+      "sample": [
+        "8090356"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"glial\" AND (TITLE_ABS:\"sterol\" OR TITLE_ABS:\"lesion\" OR TITLE_ABS:\"repair\"))",
+      "hits": 7733,
+      "sample": [
+        "42813020",
+        "42737457",
+        "42872052",
+        "43089969",
+        "42268720",
+        "43081773",
+        "42664893",
+        "43156693",
+        "42968220",
+        "43044507",
+        "42955871",
+        "43140326",
+        "42950623",
+        "42947949",
+        "43114751",
+        "43014820",
+        "43080985",
+        "42051105"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"glial\" AND (TITLE_ABS:\"sterol\" AND TITLE_ABS:\"lesion\" AND TITLE_ABS:\"repair\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}

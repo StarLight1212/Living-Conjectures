@@ -1,0 +1,90 @@
+{
+  "schema": 2,
+  "id": "LC-0002",
+  "revision": 2,
+  "field": "neuroscience",
+  "topic": "clocks",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0335"
+  ],
+  "sources": [
+    "28285822",
+    "28343966",
+    "40199869"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "Founding edition"
+    },
+    {
+      "revision": 2,
+      "date": "2026-12-19",
+      "change": "Added an English search record and updated the public format."
+    }
+  ],
+  "en": {
+    "area": "Circadian biology",
+    "title": "Can two clocks disagree after the light changes?",
+    "claim": "After a light-induced shift, a transient lag of astrocyte clocks behind neuronal clocks in the suprachiasmatic nucleus predicts fragmented sleep even after behavioral timing has adjusted.",
+    "stakes": "A single phase estimate can suggest that an organism has recovered while the cells setting that phase remain out of step. This would change how we define recovery from a shifted light schedule.",
+    "credit": "Brancaccio and colleagues [1] described astrocyte–neuron timing through glutamate signaling. Tso and colleagues [2] showed that astrocyte clocks influence behavioral period. Yeh and colleagues [3] identified a dynamic neuronal network involved in light resetting. These results already establish multiple participants in timekeeping.",
+    "gap": "The new contrast is between two animals with the same behavioral phase but different deviations from their own usual glial–neuronal offset. The normal offset can be large. Zero phase difference is not the target.",
+    "test": "Track paired cell-type clock signals and EEG-defined sleep in the same animals across a schedule shift and stable-light control. Estimate phase from homologous clock reporters and verify that both signals remain rhythmic. Compare awakenings per hour of sleep at matched circadian phase, prior wake duration and neuronal population dispersion. Test whether selectively restoring the baseline offset shortens fragmentation without moving activity onset.",
+    "defeat": "If neuronal dispersion explains the effect and a verified restoration of the cell-type offset leaves sleep unchanged within a predeclared equivalence band, reject the causal lag model. Weak reporter rhythms make phase uninterpretable.",
+    "invite": "A dual-reporter dataset with sleep scoring could test the ordering of recovery before anyone attempts a selective intervention. Report failures to estimate phase."
+  },
+  "collection": "Founding questions",
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"astrocyte\" AND TITLE_ABS:\"neuron\" AND TITLE_ABS:\"phase\" AND TITLE_ABS:\"shift\" AND TITLE_ABS:\"circadian\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"SCN\" AND (TITLE_ABS:\"astrocyte\" OR TITLE_ABS:\"phase\"))",
+      "hits": 2120,
+      "sample": [
+        "42412749",
+        "42809554",
+        "42844344",
+        "43023463",
+        "42571271",
+        "41802863",
+        "42805416",
+        "42714155",
+        "42704163",
+        "42435593",
+        "42490899",
+        "42237005",
+        "42792616",
+        "42347929",
+        "42860139",
+        "41979826",
+        "41925448",
+        "42759412"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"SCN\" AND (TITLE_ABS:\"astrocyte\" AND TITLE_ABS:\"phase\"))",
+      "hits": 5,
+      "sample": [
+        "35610047",
+        "31964686",
+        "31186021",
+        "24062487",
+        "20030539"
+      ]
+    }
+  ]
+}

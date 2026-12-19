@@ -1,0 +1,84 @@
+{
+  "schema": 2,
+  "id": "LC-0034",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Antidepressant pharmacology and affective neuroscience",
+  "topic": "treatment-metaplasticity",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0618"
+  ],
+  "sources": [
+    "28490030",
+    "34186531"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "treatment metaplasticity",
+    "title": "Does the timing of psychotherapy change symptom burden after ketamine?",
+    "claim": "For adults with treatment-resistant depression receiving ketamine, an identical course of schema-focused psychotherapy begun within 72 hours will reduce cumulative symptoms over twelve weeks more than starting two weeks later, beyond timing-matched neutral contact.",
+    "stakes": "This tests whether ketamine creates a time-limited learning window rather than merely supplying temporary symptom relief during which any subsequent psychotherapy appears effective.",
+    "gap": "The two Wilkinson studies leave open the effect of starting earlier under matched contact and expectancy. A rival symptom-opportunity model predicts equal durability whenever CBT occurs after initial improvement.",
+    "credit": "Wilkinson [1] combined concurrent CBT with ketamine in an open-label treatment-resistant depression cohort and observed prolonged responses among some initial responders. Wilkinson [2] later randomized ketamine responders to CBT or usual care, finding suggestive scale-dependent maintenance effects but not isolating timing, equal psychotherapy exposure, or all-treated-patient outcomes.",
+    "test": "Randomize participants before their first ketamine treatment to early schema-focused CBT, delayed identical CBT, or timing-matched schema-neutral contact, with equal total sessions and expectancy assessment. The participant is the unit. Primary endpoint is integrated symptom burden over twelve weeks under intention-to-treat analysis. Repeated computational estimates of belief updating test mediation without asserting causality from association. Report the randomized contrast first, treat post-treatment response strata as descriptive and publish outcomes for nonresponders.",
+    "defeat": "Equivalent cumulative symptom burden for early and delayed CBT with precise exclusion of the prespecified meaningful difference would refute the timing claim. Poor attendance, unequal expectancy, or wide intervals spanning benefit and harm would be inconclusive.",
+    "invite": "Replicate with session-level belief updates, complete nonresponder follow-up, and harmonized relapse definitions across ketamine centres."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND TITLE_ABS:\"CBT\" AND TITLE_ABS:\"timing\" AND TITLE_ABS:\"depression\")",
+      "hits": 1,
+      "sample": [
+        "42576910"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND (TITLE_ABS:\"psychotherapy\" OR TITLE_ABS:\"relapse\" OR TITLE_ABS:\"maintenance\"))",
+      "hits": 1244,
+      "sample": [
+        "43071461",
+        "43172167",
+        "42981896",
+        "43051162",
+        "43170630",
+        "42624888",
+        "42494734",
+        "42865326",
+        "42594864",
+        "43023124",
+        "41109417",
+        "42879530",
+        "42576910",
+        "42670081",
+        "43088282",
+        "42989695",
+        "42422525",
+        "41988667"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND (TITLE_ABS:\"psychotherapy\" AND TITLE_ABS:\"relapse\" AND TITLE_ABS:\"maintenance\"))",
+      "hits": 3,
+      "sample": [
+        "43071461",
+        "41109417",
+        "37300545"
+      ]
+    }
+  ]
+}

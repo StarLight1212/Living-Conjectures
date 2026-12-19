@@ -1,0 +1,96 @@
+{
+  "schema": 2,
+  "id": "LC-0048",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neuromodulation and rehabilitation",
+  "topic": "parkinson-gait-freezing",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0913"
+  ],
+  "sources": [
+    "31919131",
+    "30196050",
+    "28890315",
+    "43167299"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Parkinson gait freezing",
+    "title": "Does bilateral beta-burst overlap predict freezing beyond movement and burst duration?",
+    "claim": "During turning and barrier negotiation in Parkinson disease, bilateral STN beta-burst overlap will predict imminent freezing more strongly than either hemisphere’s burst duration, even when total bilateral burst time and gait phase are matched.",
+    "stakes": "A positive result would shift adaptive stimulation from suppressing all long bursts toward disrupting pathological interhemispheric coincidence while preserving short physiological events.",
+    "gap": "No cited study isolated overlap from bilateral burst burden during actual freezing. The rival account is that overlap merely rises because both hemispheres independently enter prolonged pathological states.",
+    "credit": "Tinkhauser [1] showed that overlapping bilateral STN bursts accompanied greater slowing during upper-limb movement. Anidi [2] linked prolonged gait-related bursts to freezing phenotype and their shortening to DBS-associated gait improvement. Syrkin-Nikolau [3] identified altered STN entropy during turning and barrier-elicited freezing, establishing a competing nonlinear marker. Klocke [4] combined burst duration with movement features to classify freezing in turns. Those predictors belong in the baseline model.",
+    "test": "In sensing-enabled participants, analyse preregistered turning and barrier trials with the step cycle as the unit nested within participant. Match overlapping and nonoverlapping epochs on bilateral burst duration, amplitude, walking speed, and gait phase using blinded propensity strata. Compare freezing onset within the next two steps. Use phase-shuffled bilateral surrogates and straight-walking trials as controls. Hold thresholds fixed from nonfreezing calibration data and retain every eligible trial to prevent event cherry-picking. Exclude data after freezing begins. Compare against movement-only prediction on held-out participants.",
+    "defeat": "Refutation requires overlap to add no out-of-sample prediction after matched unilateral burdens, or phase-shuffled overlap to perform equally well. Sparse freezing events or unstable burst detection across thresholds would be inconclusive rather than supportive.",
+    "invite": "Contribute bilateral STN recordings with synchronized foot kinematics and annotated nonfreezing turns, including trials excluded from published event analyses."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"bilateral\" AND TITLE_ABS:\"beta\" AND TITLE_ABS:\"burst\" AND TITLE_ABS:\"overlap\")",
+      "hits": 1,
+      "sample": [
+        "40013548"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"subthalamic\" AND (TITLE_ABS:\"freezing\" OR TITLE_ABS:\"gait\" OR TITLE_ABS:\"dynamics\"))",
+      "hits": 921,
+      "sample": [
+        "43167299",
+        "42860886",
+        "42571859",
+        "41131028",
+        "42239677",
+        "43088363",
+        "43102456",
+        "43032822",
+        "42098512",
+        "42236313",
+        "42405851",
+        "40992964",
+        "42405839",
+        "41388789",
+        "41553951",
+        "42909654",
+        "40677701",
+        "42759877"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"subthalamic\" AND (TITLE_ABS:\"freezing\" AND TITLE_ABS:\"gait\" AND TITLE_ABS:\"dynamics\"))",
+      "hits": 13,
+      "sample": [
+        "42860886",
+        "41131028",
+        "42239677",
+        "41388789",
+        "40709562",
+        "39884164",
+        "39355431",
+        "36070366",
+        "35783714",
+        "31665229",
+        "31505548",
+        "28892573",
+        "30196050"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "id": "LC-0030",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Depression interventions and behavioral learning",
+  "topic": "exercise-immunometabolism",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0534"
+  ],
+  "sources": [
+    "27030575",
+    "28408830",
+    "32306154"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "exercise immunometabolism",
+    "title": "Do post-exercise kynurenine pulses forecast anhedonia recovery?",
+    "claim": "In depressed adults undertaking repeated exercise, the cumulative post-session KYNA-to-KYN response, rather than fasting endpoint concentrations, will forecast later anhedonia improvement after accounting for workload, inflammation, fitness, and concurrent symptom change.",
+    "stakes": "This would decide whether sparse fasting assays miss a transient candidate biomarker or whether kynurenine changes are incidental consequences of exercise physiology.",
+    "gap": "No cited study connected repeated within-session pulses to later anhedonia in depression. The rival model attributes KYNA variation to workload and inflammatory physiology without explanatory value for reward symptoms.",
+    "credit": "Schlittler [1] observed increased plasma KYNA within one hour of endurance exercise in trained humans. Millischer [2] found no lasting plasma kynurenine change after twelve weeks of exercise in depressed patients. Joisten [3] showed transient, modality-dependent enhancement of KYNA metabolism after hypertrophic but not maximal strength loading in healthy men.",
+    "test": "Within a randomised exercise trial for depression, collect pre-session and fixed recovery-window metabolites during several prespecified early and late sessions, plus fasting endpoint samples. Compare exercise with time-matched low-exertion contact. The participant is the unit. Primary predictors are cumulative KYNA-to-KYN response and fasting change, tested against blinded anhedonia ratings and reward-task behaviour. Fix assay batches, sampling windows, workload adjustment, missing-data rules, and validation folds before unblinding to prevent selective pulse construction.",
+    "defeat": "Refutation requires fasting change to predict as well as or better than cumulative pulses, or pulse associations to disappear after workload and inflammation adjustment. Poor timing adherence or assay instability would be inconclusive.",
+    "invite": "Share timestamped exercise metabolomics, workload, inflammatory markers, fitness, medication stability, and repeated anhedonia outcomes from controlled depression studies."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"exercise\" AND TITLE_ABS:\"kynurenine\" AND TITLE_ABS:\"pulse\" AND TITLE_ABS:\"depression\")",
+      "hits": 1,
+      "sample": [
+        "28408830"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"anhedonia\" AND (TITLE_ABS:\"exercise\" OR TITLE_ABS:\"immunometabolism\"))",
+      "hits": 92,
+      "sample": [
+        "43178689",
+        "42921023",
+        "42043534",
+        "42041561",
+        "42735779",
+        "42044735",
+        "42935785",
+        "42539765",
+        "42614869",
+        "41955880",
+        "42518361",
+        "41794283",
+        "41975834",
+        "40069518",
+        "42684852",
+        "43064701",
+        "41628748",
+        "40767410"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"anhedonia\" AND (TITLE_ABS:\"exercise\" AND TITLE_ABS:\"immunometabolism\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}

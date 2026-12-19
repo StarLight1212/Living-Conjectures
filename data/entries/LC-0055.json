@@ -1,0 +1,89 @@
+{
+  "schema": 2,
+  "id": "LC-0055",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurovascular coupling, interoception and aging",
+  "topic": "matrix-memory-aging",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q1031"
+  ],
+  "sources": [
+    "34272488",
+    "28657900",
+    "39404392"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Matrix memory aging",
+    "title": "Does restoring C6S trade old-memory stability for new discrimination?",
+    "claim": "In aged hippocampus, restoring C6S while preserving net abundance will improve discrimination of newly learned similar contexts but increase interference with memories consolidated before restoration, revealing a stability-plasticity trade-off rather than uniform memory rescue.",
+    "stakes": "The result would challenge the assumption that reopening aged plasticity benefits old and new memories simultaneously, defining what perineuronal-net composition actually protects.",
+    "gap": "The rescue study tested memory after C6S manipulation but did not challenge memories established beforehand with competing similar experiences. The rival uniform-benefit model predicts improvement without retroactive interference.",
+    "credit": "Yang [1] showed that restoring C6S rescues memory and cortical potentiation in aged mice. Foscarin [2] established the age-related fall in C6S and increased inhibitory character of rat perineuronal nets. Lev-Ram [3] found exceptionally long-lived net proteins and linked blocked net remodelling to impaired long-term fear-memory stabilisation.",
+    "test": "Train aged mice on one contextual discrimination before a net-abundance-preserving C6S restoration or matched inactive control, then introduce a similar competing context after manipulation. Use mouse as the unit. Primary endpoints are retention of the original context and discrimination of the new pair, with locomotion, anxiety, cue salience and total net abundance controlled. Randomise cages, blind scoring and include a noncompeting-memory condition to distinguish interference from general forgetting.",
+    "defeat": "The trade-off is refuted if C6S restoration improves new discrimination while preserving original-memory precision under strong competition. Failure to alter C6S locally or floor-level baseline retention would leave the conjecture untested.",
+    "invite": "Replicate with archived pre-manipulation memory baselines, blinded context confusion matrices and quantitative C4S, C6S and net-abundance measurements."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"C6S\" AND TITLE_ABS:\"memory\" AND TITLE_ABS:\"interference\" AND TITLE_ABS:\"aging\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"perineuronal\" AND (TITLE_ABS:\"nets\" OR TITLE_ABS:\"memory\" OR TITLE_ABS:\"stability\"))",
+      "hits": 1118,
+      "sample": [
+        "43086261",
+        "42813517",
+        "42850306",
+        "41485138",
+        "43104571",
+        "42812881",
+        "43199262",
+        "40501146",
+        "42207637",
+        "42556715",
+        "42586192",
+        "42605669",
+        "42892540",
+        "43027905",
+        "43075809",
+        "43162774",
+        "42258373",
+        "42692858"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"perineuronal\" AND (TITLE_ABS:\"nets\" AND TITLE_ABS:\"memory\" AND TITLE_ABS:\"stability\"))",
+      "hits": 9,
+      "sample": [
+        "42020548",
+        "42504275",
+        "40610224",
+        "40999235",
+        "40538102",
+        "35985392",
+        "38317026",
+        "30627657",
+        "28921934"
+      ]
+    }
+  ]
+}

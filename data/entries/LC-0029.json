@@ -1,0 +1,97 @@
+{
+  "schema": 2,
+  "id": "LC-0029",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Depression interventions and behavioral learning",
+  "topic": "behavioral-activation-learning",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0523"
+  ],
+  "sources": [
+    "21853083",
+    "27865100"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "behavioral activation learning",
+    "title": "Does mastery reduce effort cost before pleasure returns?",
+    "claim": "During behavioral activation for major depression, repeated attainable successes will reduce computational effort sensitivity before changing consummatory pleasure, and this early shift will exceed that produced by yoked activity lacking success-contingent progression.",
+    "stakes": "The finding would distinguish learned mastery from movement, expectancy, and social contact as the active ingredient supporting low-threshold behavioral activation.",
+    "gap": "Prior work measured effort deficits or acute activity effects, not whether controllable success updates latent effort cost. The rival exposure model predicts equal improvement under identical workloads regardless of success contingency.",
+    "credit": "Cléry-Melin [1] showed that monetary incentives insufficiently energised calibrated grip force in major depression, identifying impaired incentive mobilisation rather than simple weakness. Bewernick [2] found that increased motor activity during walking accompanied improved mood and incentive drive, but the uncontrolled temporal association could not isolate mastery learning from movement.",
+    "test": "Randomise depressed participants to progressively attainable activities, yoked identical activities with noncontingent difficulty order, or supportive contact. The participant is the unit. Measure effort discounting, reward-scaled grip force, consummatory pleasure, expectancy, and activity before each block and at follow-up. Pre-specify effort sensitivity as the early endpoint and blinded clinician-rated motivation as the distal endpoint. Match workload and feedback frequency, stratify baseline motor capacity, and retain all randomised participants to limit expectancy and completion bias.",
+    "defeat": "The conjecture fails if effort sensitivity changes only after pleasure, or equally under yoked noncontingent activity. Failure to complete enough matched activities or unstable computational parameters would make the comparison inconclusive.",
+    "invite": "Provide behavioral-activation datasets containing activity difficulty, success feedback, effort choices, pleasure ratings, motor capacity, and session-level symptom trajectories."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"depression\" AND TITLE_ABS:\"mastery\" AND TITLE_ABS:\"effort\" AND TITLE_ABS:\"discounting\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"behavioral\" AND (TITLE_ABS:\"activation\" OR TITLE_ABS:\"reward\" OR TITLE_ABS:\"motivation\"))",
+      "hits": 47079,
+      "sample": [
+        "42580182",
+        "43123189",
+        "41721194",
+        "41874785",
+        "43088344",
+        "42661685",
+        "43038246",
+        "43098483",
+        "43151402",
+        "41930799",
+        "43172489",
+        "42938501",
+        "42702304",
+        "42875640",
+        "42303963",
+        "42910461",
+        "42352593",
+        "41898125"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"behavioral\" AND (TITLE_ABS:\"activation\" AND TITLE_ABS:\"reward\" AND TITLE_ABS:\"motivation\"))",
+      "hits": 260,
+      "sample": [
+        "43123189",
+        "41874785",
+        "43151402",
+        "41930799",
+        "41397577",
+        "42637555",
+        "41105801",
+        "42108453",
+        "41565608",
+        "42014339",
+        "41440122",
+        "42211761",
+        "41085662",
+        "42038339",
+        "40054413",
+        "42569920",
+        "41439716",
+        "41916786"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 2,
+  "id": "LC-0005",
+  "revision": 2,
+  "field": "neuroscience",
+  "topic": "pharmacology",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0711"
+  ],
+  "sources": [
+    "28193887",
+    "35750034",
+    "35913019"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "Founding edition"
+    },
+    {
+      "revision": 2,
+      "date": "2026-12-19",
+      "change": "Added an English search record and updated the public format."
+    }
+  ],
+  "en": {
+    "area": "Pharmacology",
+    "title": "Does a lysosome need a recovery interval?",
+    "claim": "At matched integrated TMEM175 activity and mean lysosomal pH, separated activity bouts preserve more mitochondrial turnover than sustained activity while retaining the same clearance of α-synuclein.",
+    "stakes": "A time-dependent trade-off would change what pharmacologists measure when evaluating a target. An endpoint measured once can miss the cost of sustained channel activity.",
+    "credit": "Jinn and colleagues [1] linked TMEM175 deficiency to lysosomal and mitochondrial impairment. Hu and colleagues [2] described proton conductance and acidification. Qu and colleagues [3] reported impaired mitophagy at increased function. The studies differ in models and channel interpretation. Their results do not demonstrate a single dose-response curve.",
+    "gap": "A recovery process predicts that the spacing of otherwise identical bouts matters. A peak-only model predicts equal outcomes for identical peaks. A pH-only explanation requires comparing the entire acidity trajectory, including excursions.",
+    "test": "In donor-derived dopaminergic neuron models, first demonstrate direct target engagement and reproducible dynamic range. Compare a sustained condition with two schedules matched for peak, cumulative activity, total active time and observation window but differing in clustering. Measure mitophagic flux and α-synuclein turnover independently. Track pH distributions, viability and off-target effects. Use donors as replicates.",
+    "defeat": "A benefit over sustained activity alone is insufficient. If matched-peak spacing has no meaningful effect or preserves mitochondria at the expense of protein turnover, reject the joint mechanism. If the pH histories cannot be separated from timing, the mechanism remains unresolved.",
+    "invite": "We need pharmacologists to challenge the feasibility of measuring channel activity independently of pH. A failed measurement validation is worth reporting before a larger study."
+  },
+  "collection": "Founding questions",
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"TMEM175\" AND TITLE_ABS:\"mitophagy\" AND TITLE_ABS:\"activation\" AND TITLE_ABS:\"interval\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"TMEM175\" AND TITLE_ABS:\"mitophagy\")",
+      "hits": 3,
+      "sample": [
+        "42858326",
+        "42803978",
+        "35913019"
+      ]
+    }
+  ]
+}

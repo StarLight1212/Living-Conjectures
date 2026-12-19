@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "id": "LC-0044",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Receptors, synapses and ion channels",
+  "topic": "interneuron-channels",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0834"
+  ],
+  "sources": [
+    "42814106",
+    "25401298",
+    "41818146"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Interneuron channels",
+    "title": "Does Kv3.1 trafficking outperform channel potentiation after seizures?",
+    "claim": "In seizure-exposed parvalbumin interneurons retaining wild-type KCNC1, restoring Kv3.1 membrane delivery will recover high-frequency firing and network inhibition more completely than an equal whole-cell Kv3 current increase produced by positive allosteric modulation.",
+    "stakes": "This determines whether post-seizure Kv3.1 mislocalization is an independent maintenance mechanism or merely a biomarker of insufficient channel conductance.",
+    "gap": "The closest seizure study potentiated residual channels without independently restoring their surface distribution. The rival conductance-only model predicts identical recovery whenever total Kv3 current is matched.",
+    "credit": "Vermudez [1] found reduced, cytoplasmically mislocalized Kv3.1 in seizing Scn1a-haploinsufficient mice and showed that positive modulation suppressed several seizure types. Muona [2] identified recurrent KCNC1 Arg320His in progressive myoclonus epilepsy, establishing that intrinsic Kv3.1 dysfunction can cause epilepsy but not that trafficking rescue surpasses gating modulation. Maureira [3] identified trafficking and localization defects for a disease-associated Kv3.1 variant. The current test concerns seizure-exposed cells with wild-type KCNC1.",
+    "test": "In seizure-exposed Scn1a-haploinsufficient mice, compare PV-selective restoration of Kv3.1 surface delivery, positive modulation, combined treatment, and inactive controls. Match whole-cell Kv3 current between the first two groups before comparison. The animal is the unit. Primary endpoints are sustained PV firing, unitary inhibitory output, and cortical excitation-inhibition balance, with spontaneous electrographic events secondary. Randomize litters, blind acquisition and scoring, include nonseizing controls, and retain all animals satisfying prospectively defined recording-quality criteria.",
+    "defeat": "The conjecture is refuted if current-matched positive modulation restores PV firing and inhibition within a narrow equivalence margin of trafficking rescue. Failure to increase surface Kv3.1 or unequal current matching is only inconclusive.",
+    "invite": "Provide paired Kv3.1 surface-localization and PV-firing measurements from seizure models, especially interventions that change trafficking without altering transcription."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"Kv3.1\" AND TITLE_ABS:\"trafficking\" AND TITLE_ABS:\"PV\" AND TITLE_ABS:\"interneurons\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"KCNC1\" AND (TITLE_ABS:\"seizures\" OR TITLE_ABS:\"channel\" OR TITLE_ABS:\"modulation\"))",
+      "hits": 55,
+      "sample": [
+        "42631129",
+        "41705663",
+        "42347804",
+        "41818146",
+        "41411464",
+        "41622135",
+        "42578035",
+        "40765656",
+        "41999155",
+        "37203213",
+        "38725150",
+        "38783211",
+        "38266642",
+        "39881864",
+        "34232791",
+        "36419348",
+        "37928363",
+        "36225112"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"KCNC1\" AND (TITLE_ABS:\"seizures\" AND TITLE_ABS:\"channel\" AND TITLE_ABS:\"modulation\"))",
+      "hits": 1,
+      "sample": [
+        "34232791"
+      ]
+    }
+  ]
+}

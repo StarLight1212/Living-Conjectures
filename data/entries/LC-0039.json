@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "id": "LC-0039",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurodegeneration, glia and myelin",
+  "topic": "axoglial-metabolism",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0731"
+  ],
+  "sources": [
+    "27292539",
+    "29490274",
+    "38267524"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Axoglial metabolism",
+    "title": "Does tract architecture outweigh firing rate in axonal fuel choice?",
+    "claim": "After tract and oxygenation are matched, increasing firing frequency will amplify Kir4.1-driven oligodendroglial glycolysis and MCT1-mediated lactate delivery rather than switch axons to direct glucose use. Apparent glucose dominance will instead track panglial architecture and substrate access.",
+    "stakes": "This challenges a frequency-defined fuel switch and determines whether white-matter metabolic vulnerability should be classified by activity or tract organisation.",
+    "gap": "The strongest glucose and lactate results came from different tracts and deprivation paradigms. They do not support the rival frequency-switch model independently of network density, oxygenation and substrate delivery.",
+    "credit": "Saab [1] showed activity-linked oligodendroglial NMDA signalling recruits GLUT1 and supports glycolysis in optic nerve. Meyer [2] found glucose, not lactate, best sustained callosal compound action potentials through oligodendrocyte networks. Looser [3] demonstrated frequency-scaled, Kir4.1-dependent axonal lactate surges in optic nerve.",
+    "test": "Compare optic nerve and corpus callosum preparations under identical oxygen, glucose, lactate and stimulation schedules spanning low to high firing. Measure axonal glucose, lactate and ATP sensors with compound action potentials as the functional endpoint. Cross oligodendroglial Kir4.1, MCT1 and GLUT1 perturbations within each tract, include unstimulated and workload-matched controls, randomise preparation order and retain all nerves meeting prespecified baseline conduction criteria. Use donors or animals as independent replicates and model nested observations.",
+    "defeat": "A reproducible within-tract transition from MCT1 dependence at low frequency to axonal glucose dependence at high frequency would refute the conjecture. Sensor changes without matched conduction or ATP effects would remain inconclusive.",
+    "invite": "Provide same-tract frequency series combining axonal metabolite sensors, transporter perturbations and conduction from independent laboratories."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"oligodendrocyte\" AND TITLE_ABS:\"fuel\" AND TITLE_ABS:\"firing\" AND TITLE_ABS:\"frequency\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"white\" AND (TITLE_ABS:\"matter\" OR TITLE_ABS:\"metabolic\" OR TITLE_ABS:\"coupling\"))",
+      "hits": 102685,
+      "sample": [
+        "42595639",
+        "43183652",
+        "42941249",
+        "43191784",
+        "43079184",
+        "43038554",
+        "43184517",
+        "42509708",
+        "42965796",
+        "41896361",
+        "43183299",
+        "42896688",
+        "42889118",
+        "42751909",
+        "42836739",
+        "43184566",
+        "43194318",
+        "42077351"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"white\" AND (TITLE_ABS:\"matter\" AND TITLE_ABS:\"metabolic\" AND TITLE_ABS:\"coupling\"))",
+      "hits": 59,
+      "sample": [
+        "42595639",
+        "43183652",
+        "42941249",
+        "43038554",
+        "41896361",
+        "43036545",
+        "40603311",
+        "42874828",
+        "41462894",
+        "42516874",
+        "43157243",
+        "41615615",
+        "42389111",
+        "40309660",
+        "42621038",
+        "41620576",
+        "40343631",
+        "41957057"
+      ]
+    }
+  ]
+}

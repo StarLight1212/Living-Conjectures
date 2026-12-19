@@ -1,0 +1,83 @@
+{
+  "schema": 2,
+  "id": "LC-0049",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neuromodulation and rehabilitation",
+  "topic": "epilepsy-network-dynamics",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0921"
+  ],
+  "sources": [
+    "32358560",
+    "31575122",
+    "39138153"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Epilepsy network dynamics",
+    "title": "Does local recovery after a probe predict seizures beyond network excitability?",
+    "claim": "In focal epilepsy, a pre-seizure increase in response decay time at onset-zone contacts relative to nearby contacts predicts seizures beyond whole-network excitability, passive slowing measures and cycle phase.",
+    "stakes": "This tests whether resilience is an active network property rather than a passive signal statistic and could resolve contradictory critical-slowing findings without asserting deterministic seizure prediction.",
+    "gap": "A network-wide excitability change could explain the advantage of active probing. The proposed increment is an onset-zone-specific recovery delay that predicts later seizures beyond network propagation, passive features and seizure cycles.",
+    "credit": "Maturana [1] associated long-timescale intracranial autocorrelation and variance changes with seizure susceptibility in fourteen people, while noting heterogeneous transitions. Wilkat [2] found no surrogate-validated preictal critical slowing across 105 seizures from twenty-eight people. Together they establish the central conflict but neither directly measured recovery from controlled perturbation. Lepeu [3] already compared active probes with passive signatures, finding superior excitability decoding with active probing. This is a direct precedent.",
+    "test": "Within existing implanted monitoring studies, treat each contact-epoch as the unit and compare responses to clinically scheduled identical single-pulse probes. Estimate decay time and reverberation separately for onset-zone and neighbouring contacts during matched circadian phase, medication state, sleep state, and spike burden. The endpoint is prospectively defined recovery-time elevation before seizures versus time-matched nonseizure controls. Lock contact labels and exclusion rules before outcome alignment to prevent retrospective window selection. Evaluate incremental prediction on future held-out time blocks and held-out patients. Include evoked network propagation in the benchmark.",
+    "defeat": "With reliable responses and adequate seizure counts, rule out the model if a prespecified meaningful gain over the full benchmark can be excluded. A change common to onset-zone and neighboring contacts defeats the localization claim. Sparse probes leave the comparison unresolved.",
+    "invite": "Provide deidentified pulse-response epochs with fixed onset-zone labels, medication timing, sleep state, and all eligible nonseizure control windows."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"epilepsy\" AND TITLE_ABS:\"perturbational\" AND TITLE_ABS:\"recovery\" AND TITLE_ABS:\"time\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"critical\" AND (TITLE_ABS:\"slowing\" OR TITLE_ABS:\"seizure\" OR TITLE_ABS:\"susceptibility\"))",
+      "hits": 26840,
+      "sample": [
+        "43166790",
+        "43096100",
+        "42764190",
+        "43109568",
+        "42978792",
+        "43203863",
+        "42888794",
+        "43018833",
+        "43142232",
+        "41352235",
+        "41673540",
+        "42889471",
+        "42210782",
+        "42294472",
+        "42766076",
+        "40202808",
+        "40401642",
+        "43142484"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"critical\" AND (TITLE_ABS:\"slowing\" AND TITLE_ABS:\"seizure\" AND TITLE_ABS:\"susceptibility\"))",
+      "hits": 3,
+      "sample": [
+        "40202808",
+        "32358560",
+        "31575122"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 2,
+  "id": "LC-0046",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Receptors, synapses and ion channels",
+  "topic": "presynaptic-calcium",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [],
+  "sources": [
+    "27429220",
+    "10707986"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Presynaptic calcium",
+    "title": "Does mitochondrial calcium uptake decode presynaptic burst duration?",
+    "claim": "At cortical excitatory boutons, MCU-mediated uptake acts as a burst-duration discriminator that is negligible for isolated spikes, limits asynchronous release after intermediate trains, and supports vesicle replenishment during longer trains through metabolic coupling.",
+    "stakes": "This would replace a unitary calcium-buffer model with a frequency-dependent switch linking release timing and vesicle supply at individual boutons.",
+    "gap": "Prior studies compared synapses or broad stimulation regimes but did not map a within-bouton transition from calcium buffering to metabolic support. The rival model predicts a monotonic effect of MCU across train durations.",
+    "credit": "Kwon [1] showed that bouton mitochondria and MCU-dependent calcium clearance determine release properties along mouse cortical axons. Zenisek [2] found plasma-membrane extrusion dominated calcium clearance at goldfish retinal ribbon terminals, with mitochondrial uptake prominent only under large loads, establishing an important synapse-type and activity boundary.",
+    "test": "At identified cortical excitatory boutons, compare control, MCU loss, wild-type MCU rescue, and transport-dead rescue across isolated spikes and prospectively fixed short, intermediate, and long trains. The bouton is the unit nested within neuron and animal. Simultaneously quantify cytosolic and mitochondrial calcium, synchronous and asynchronous release, ATP state, and vesicle-pool replenishment. Randomize train order, include nonmitochondrial boutons as internal controls, blind event classification, and retain all boutons passing stimulation-independent quality thresholds.",
+    "defeat": "The conjecture is refuted if MCU perturbation changes release monotonically across train lengths, or if replenishment effects persist after matching ATP state. Absent mitochondrial occupancy or sensor saturation would make a bouton inconclusive.",
+    "invite": "Share simultaneous bouton calcium, ATP, exocytosis, and replenishment traces across controlled train lengths and synapse classes."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"MCU\" AND TITLE_ABS:\"presynaptic\" AND TITLE_ABS:\"burst\" AND TITLE_ABS:\"release\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"mitochondria\" AND (TITLE_ABS:\"calcium\" OR TITLE_ABS:\"vesicle\" OR TITLE_ABS:\"replenishment\"))",
+      "hits": 12537,
+      "sample": [
+        "43201509",
+        "42936108",
+        "43148005",
+        "43176796",
+        "42975745",
+        "43069274",
+        "43198653",
+        "43176535",
+        "42928447",
+        "42115317",
+        "43028082",
+        "43082706",
+        "43155364",
+        "43156032",
+        "42772191",
+        "42920681",
+        "42692851",
+        "42961624"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"mitochondria\" AND (TITLE_ABS:\"calcium\" AND TITLE_ABS:\"vesicle\" AND TITLE_ABS:\"replenishment\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}

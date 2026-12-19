@@ -1,0 +1,88 @@
+{
+  "schema": 2,
+  "id": "LC-0056",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurovascular coupling, interoception and aging",
+  "topic": "aged-capillary-networks",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [],
+  "sources": [
+    "36207315",
+    "24670647",
+    "21040844"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Aged capillary networks",
+    "title": "Does failed pericyte repair destabilise aged neurovascular coupling?",
+    "claim": "After focal pericyte loss, aging will impair sensory-evoked flow primarily through persistent network-level flow heterogeneity and capillary steal, while surviving pericytes retain near-normal acute dilation, making failed structural repair the dominant defect.",
+    "stakes": "This distinguishes defective capillary remodelling from globally weakened contractility as the mechanism limiting neurovascular reliability in aging and interpreting functional imaging signals.",
+    "gap": "The closest ablation study measured resting network repair but not evoked-flow reliability. The rival contractility model predicts uniformly smaller dilation in aged surviving pericytes regardless of local repair state.",
+    "credit": "Berthiaume [1] showed that focal pericyte loss causes dilation, flow steal and regression, with slower repair in aged mice. Hall [2] reported rapid pericyte relaxation during functional hyperaemia and substantial capillary control of flow. Bell [3] linked chronic pericyte deficiency to reduced activation-evoked blood flow before neurodegeneration.",
+    "test": "Longitudinally map sensory-evoked diameter and red-cell flux before and after one mapped pericyte loss in adult and aged mice. Use mouse as the primary unit and trial-to-trial flow reliability in downstream capillaries as the endpoint. Compare repaired, persistently uncovered and distant branches, with matched neural activity, baseline flux and sham illumination. Analyse all pre-mapped branches under blinded labels and separate local dilation magnitude from network heterogeneity and flow steal.",
+    "defeat": "The repair model is refuted if aged impairment is spatially uniform and explained by smaller surviving-pericyte dilation rather than uncovered-network topology. Weak neural activation or widespread vascular injury would make the mechanism indeterminate.",
+    "invite": "Share longitudinal single-capillary maps linking pericyte coverage, sensory responses, flow heterogeneity and branch fate in young and aged animals."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"aged\" AND TITLE_ABS:\"pericyte\" AND TITLE_ABS:\"flow\" AND TITLE_ABS:\"repair\")",
+      "hits": 1,
+      "sample": [
+        "39421347"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"neurovascular\" AND (TITLE_ABS:\"coupling\" OR TITLE_ABS:\"capillary\" OR TITLE_ABS:\"remodeling\"))",
+      "hits": 3700,
+      "sample": [
+        "43048831",
+        "42679014",
+        "42679015",
+        "43145994",
+        "42945031",
+        "42895153",
+        "43045945",
+        "42623473",
+        "43015638",
+        "42785546",
+        "42755742",
+        "42864685",
+        "42571539",
+        "42964755",
+        "41609600",
+        "42759186",
+        "42866370",
+        "41421149"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"neurovascular\" AND (TITLE_ABS:\"coupling\" AND TITLE_ABS:\"capillary\" AND TITLE_ABS:\"remodeling\"))",
+      "hits": 8,
+      "sample": [
+        "42895153",
+        "43045945",
+        "41873904",
+        "39947907",
+        "31576670",
+        "31013991",
+        "30937860",
+        "26844326"
+      ]
+    }
+  ]
+}

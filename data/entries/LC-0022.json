@@ -1,0 +1,88 @@
+{
+  "schema": 2,
+  "id": "LC-0022",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sleep, memory and dreaming",
+  "topic": "synaptic-remodelling",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0415"
+  ],
+  "sources": [
+    "34873044",
+    "32968048",
+    "24904169"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Synaptic remodelling",
+    "title": "Does NREM build candidates that REM prunes by representational conflict?",
+    "claim": "After motor learning in adolescent mice, NREM will add candidate spines near learning-inactive neighbours, whereas subsequent REM will preferentially eliminate candidates coactive with an old conflicting skill and retain candidates encoding complementary features.",
+    "stakes": "A positive result would replace a generic growth-then-pruning account with a sequential algorithm that resolves interference locally within dendritic branches.",
+    "gap": "No cited study tracked the same candidate synapses across ordered NREM and REM while measuring whether elimination reflects conflict with an older representation rather than indiscriminate refinement.",
+    "credit": "Adler [1] established sleep-dependent filopodia and spine formation near learning-inactive spines in adolescent mouse motor cortex. Zhou [2] showed REM-dependent, calcium-spike-mediated spine elimination after sensory or fear experience. Yang [3] demonstrated task-specific branch formation and protection of new motor-cortex spines, including after multiple tasks.",
+    "test": "Track identified layer-five motor-cortex dendritic segments across two overlapping skills in mice, assigning animals before imaging to intact NREM-to-REM sleep, REM-selective interruption, or sleep-time-matched interruption outside REM. Use hierarchical inference with spines nested within animals. Relate survival to calcium-pattern similarity with old and new skill ensembles. Primary endpoints are conflict-dependent elimination and next-day interference. Blind image scoring, preregister branches before outcomes, and retain every traceable spine to prevent favourable-field selection.",
+    "defeat": "The conjecture is refuted if REM survival is unrelated to old-skill similarity while sleep state still alters turnover detectably. Poor imaging retention or absent learning-related spine formation would be inconclusive, not supportive of indiscriminate pruning.",
+    "invite": "Share longitudinal spine images with sleep staging, task-labelled activity, and complete branch inclusion logs for independent reanalysis."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"REM\" AND TITLE_ABS:\"dendritic\" AND TITLE_ABS:\"spine\" AND TITLE_ABS:\"elimination\")",
+      "hits": 2,
+      "sample": [
+        "32968048",
+        "28092659"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"synaptic\" OR TITLE_ABS:\"remodelling\" OR TITLE_ABS:\"learning\"))",
+      "hits": 11996,
+      "sample": [
+        "41663673",
+        "42879336",
+        "42547206",
+        "43087110",
+        "42602088",
+        "43110005",
+        "43050171",
+        "41717778",
+        "42637552",
+        "42335020",
+        "43067618",
+        "42519017",
+        "43183766",
+        "43096110",
+        "42984298",
+        "40590499",
+        "42216239",
+        "43110071"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"synaptic\" AND TITLE_ABS:\"remodelling\" AND TITLE_ABS:\"learning\"))",
+      "hits": 5,
+      "sample": [
+        "41663673",
+        "32248786",
+        "32034706",
+        "22879061",
+        "21075230"
+      ]
+    }
+  ]
+}

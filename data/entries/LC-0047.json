@@ -1,0 +1,86 @@
+{
+  "schema": 2,
+  "id": "LC-0047",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neuromodulation and rehabilitation",
+  "topic": "cortical-dbs-mechanisms",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0911"
+  ],
+  "sources": [
+    "30201770",
+    "32019827",
+    "38459031"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Cortical DBS mechanisms",
+    "title": "Do different cortical responses predict the onset and persistence of motor benefit?",
+    "claim": "During continuous therapeutic STN stimulation, short-latency cortical responses will predict initial motor improvement, whereas sustained sensorimotor beta desynchronization will track maintained benefit after those evoked responses adapt.",
+    "stakes": "This separates a contact-localization marker from the maintained therapeutic mechanism and challenges programming theories that treat persistent hyperdirect recruitment as necessary for benefit.",
+    "gap": "The closest studies associated several cortical signals with effective stimulation but did not temporally dissociate onset prediction from maintenance or test the rival model that hyperdirect activation must remain strong.",
+    "credit": "Miocinovic [1] mapped short-latency hyperdirect responses in implanted humans and linked their amplitude to therapeutic contacts. Johnson [2] found antidromic M1 activation during STN but not GPi stimulation in parkinsonian macaques, yet it weakened while benefit persisted. Spooner [3] linked effective human contacts to evoked responses, beta reduction, and better tapping.",
+    "test": "Randomize therapeutic and suboptimal directional settings within participant-side sessions while matching delivered current and medication state. Quantify short-latency response amplitude, cortical beta suppression, and blinded tapping kinematics from stimulation onset through prolonged exposure. Use hierarchical inference with contact sessions nested within participants. Test whether early responses predict onset slope while later beta suppression predicts maintained velocity independently. Register contacts and time windows before unblinding to prevent selecting favourable channels or epochs.",
+    "defeat": "The conjecture is refuted if maintained benefit follows persistent short-latency response amplitude after accounting for beta suppression, or if beta suppression loses all predictive value. Noisy cortical recordings or absent behavioural separation between settings would be inconclusive.",
+    "invite": "Share chronic cortical sensing with synchronized kinematics, including ineffective contacts and sessions where evoked responses adapt without symptom rebound."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"STN\" AND TITLE_ABS:\"cortical\" AND TITLE_ABS:\"response\" AND TITLE_ABS:\"adaptation\")",
+      "hits": 3,
+      "sample": [
+        "40374107",
+        "39655402",
+        "32694975"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"Parkinson\" AND (TITLE_ABS:\"DBS\" OR TITLE_ABS:\"beta\" OR TITLE_ABS:\"desynchronization\"))",
+      "hits": 1721,
+      "sample": [
+        "43188645",
+        "42895023",
+        "42246041",
+        "43102455",
+        "42817906",
+        "41493199",
+        "41532262",
+        "42955392",
+        "42282950",
+        "41025356",
+        "42747368",
+        "43023955",
+        "42947537",
+        "42544783",
+        "41810591",
+        "42558032",
+        "42855742",
+        "42595494"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"Parkinson\" AND (TITLE_ABS:\"DBS\" AND TITLE_ABS:\"beta\" AND TITLE_ABS:\"desynchronization\"))",
+      "hits": 2,
+      "sample": [
+        "26409266",
+        "20702790"
+      ]
+    }
+  ]
+}

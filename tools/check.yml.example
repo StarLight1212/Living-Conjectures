@@ -1,0 +1,20 @@
+name: Catalog checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "${{ matrix.python }}"
+      - run: python tools/build.py --check
+      - run: python tools/edition.py --check
+      - run: python -m unittest discover -s tests -v

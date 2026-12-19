@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "LC-0007",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Memory and learning circuits",
+  "topic": "social-memory-circuits",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0112"
+  ],
+  "sources": [
+    "35180391",
+    "32968277",
+    "38382521",
+    "41027906"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Social memory circuits",
+    "title": "Do LEC identity ensembles route specific social memories into CA2 ripples?",
+    "claim": "During post-exploration non-REM sleep, ripple-locked activity in LEC neurons encoding one conspecific will selectively reinstate that identity in CA2, and silencing only their CA2 terminals will impair later identity recognition while sparing object and place memory.",
+    "stakes": "The result would decide whether CA2 ripples consolidate identifiable social content received from LEC or merely provide a nonspecific consolidation state.",
+    "gap": "The closest studies separately established LEC input, CA2 ripples, and identity geometry. None tested whether encoding-defined LEC input determines ripple content, against the rival model of content-independent CA2 consolidation.",
+    "credit": "Lopez-Rojas [1] established in mice that direct LEC-to-CA2 input carries social information required for memory. Oliva [2] showed CA2 ripple reactivation and ripple-dependent social consolidation. Boyle [3] found identity and familiarity occupy distinct CA2 population geometries, constraining any mechanism to preserve identity rather than merely novelty. Park [4] identified a ventral CA1–infralimbic contribution to familiarity consolidation, an alternative to identity-specific routing through CA2.",
+    "test": "In mice exploring two conspecifics at matched locations, identify each LEC-to-CA2 ensemble during encoding and inhibit one ensemble only during subsequent CA2 ripples. Compare recognition of both identities, ordinary objects, and locations against yoked-ripple, random-ensemble, and no-light controls. The primary unit is the animal, with sessions nested. Endpoints are identity-specific CA2 reinstatement and recognition preference. Predefine ensemble classifiers and retain every detected ripple to prevent event selection.",
+    "defeat": "The conjecture is refuted if selective inhibition equally alters both identities despite preserved ripple incidence and pathway specificity. Failed ensemble separation or a global reduction in CA2 ripples would be inconclusive because the manipulation would not isolate identity routing.",
+    "invite": "Contribute simultaneous LEC-CA2 recordings with repeated identities, ripple timestamps, classifier outputs, and identity-specific recognition from an independent laboratory."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"LEC\" AND TITLE_ABS:\"CA2\" AND TITLE_ABS:\"identity\" AND TITLE_ABS:\"ripples\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"social\" AND (TITLE_ABS:\"memory\" OR TITLE_ABS:\"entorhinal\" OR TITLE_ABS:\"hippocampus\"))",
+      "hits": 20328,
+      "sample": [
+        "42694366",
+        "42896555",
+        "42973165",
+        "42867479",
+        "43198639",
+        "43105840",
+        "42525516",
+        "42551659",
+        "42248888",
+        "42048628",
+        "41606091",
+        "42806658",
+        "42521620",
+        "42217310",
+        "42469025",
+        "42268954",
+        "41997012",
+        "42700332"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"social\" AND (TITLE_ABS:\"memory\" AND TITLE_ABS:\"entorhinal\" AND TITLE_ABS:\"hippocampus\"))",
+      "hits": 46,
+      "sample": [
+        "42694366",
+        "42048628",
+        "40983366",
+        "40840443",
+        "39105449",
+        "39894154",
+        "40971324",
+        "40467855",
+        "38338822",
+        "35180391",
+        "36965045",
+        "37326250",
+        "40395755",
+        "36762797",
+        "36583397",
+        "36411441",
+        "35974377",
+        "30953696"
+      ]
+    }
+  ]
+}

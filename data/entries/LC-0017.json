@@ -1,0 +1,96 @@
+{
+  "schema": 2,
+  "id": "LC-0017",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Insomnia, arousal and circadian biology",
+  "topic": "sleep-interoception",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0315"
+  ],
+  "sources": [
+    "27634787",
+    "26268858",
+    "35863180"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "sleep interoception",
+    "title": "Does sleeping cardiac gain mark perceived wake independently of autonomic arousal?",
+    "claim": "Within stable N2 sleep, larger late heartbeat-evoked cortical responses will predict immediate reports of wakefulness and subsequent duration underestimation after controlling cardiac field artefact, heart-rate variability, cortical fast power, anxiety, and objective sleep continuity.",
+    "stakes": "A positive result would replace an anatomically overclaimed insula mechanism with a measurable state-specific interoceptive precision account that competes against generalized autonomic and cortical hyperarousal.",
+    "gap": "The closest studies separately measured waking interoception, normal sleep-stage modulation, or salience connectivity. None tied artefact-controlled sleeping heartbeat responses to contemporaneous state judgements against fast-EEG and autonomic rival explanations.",
+    "credit": "Wei [1] found enlarged late frontal heartbeat-evoked potentials during presleep wake in insomnia. Lechinger [2] showed that heartbeat-locked EEG amplitude changes systematically across healthy sleep stages. Li [3] associated sleep discrepancy with anterior-insula network alterations, but mainly identified waking connectivity rather than heartbeat-locked sleeping activity.",
+    "test": "Record ECG and high-density EEG during serial N2 awakenings in insomnia and matched controls. Use hierarchical inference with heartbeats nested within awakenings and participants. Estimate late heartbeat responses with preregistered cardiac-field rejection and negative-control latencies. Predict immediate sleep-or-wake reports using heartbeat response, beta power, heart-rate variability, stage depth, and anxiety together. Validate by participant-held-out prediction, include all quality-qualified beats, and test whether event probabilities aggregate to morning duration discrepancy without interpreting group associations as causal.",
+    "defeat": "Refutation requires heartbeat responses to contribute no stable predictive information after artefact, fast power, and autonomic covariates in both groups. Failure of source localization to identify insula would be inconclusive because the revised claim is electrophysiological, not anatomical.",
+    "invite": "Share sleep EEG with synchronized ECG, serial state reports, and transparent heartbeat artefact masks for independent model validation."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"heartbeat\" AND TITLE_ABS:\"evoked\" AND TITLE_ABS:\"sleep\" AND TITLE_ABS:\"perception\")",
+      "hits": 1,
+      "sample": [
+        "42362487"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"insomnia\" AND (TITLE_ABS:\"interoception\" OR TITLE_ABS:\"sleep\"))",
+      "hits": 21737,
+      "sample": [
+        "42561095",
+        "42283104",
+        "43182087",
+        "43166233",
+        "43096692",
+        "43166229",
+        "43158283",
+        "43070131",
+        "43166230",
+        "43167508",
+        "43062374",
+        "43164652",
+        "43101694",
+        "42974656",
+        "43041085",
+        "43138867",
+        "43073229",
+        "42992155"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"insomnia\" AND (TITLE_ABS:\"interoception\" AND TITLE_ABS:\"sleep\"))",
+      "hits": 14,
+      "sample": [
+        "42283104",
+        "42664585",
+        "40701034",
+        "40116644",
+        "40073026",
+        "39160454",
+        "38870144",
+        "38059356",
+        "39193038",
+        "36153623",
+        "31515853",
+        "30877955",
+        "27634787",
+        "36040816"
+      ]
+    }
+  ]
+}

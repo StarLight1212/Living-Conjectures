@@ -1,0 +1,100 @@
+{
+  "schema": 2,
+  "id": "LC-0009",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Memory and learning circuits",
+  "topic": "temporal-sequence-coding",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0117"
+  ],
+  "sources": [
+    "28434800",
+    "33952512",
+    "25810520"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Temporal sequence coding",
+    "title": "Does entorhinal phase precession bind order independently of spatial rate maps?",
+    "claim": "When MEC spatial firing rates remain stable, selectively degrading theta phase precession will abolish ordered CA1 theta sequences and impair memory for event order while preserving place recognition and item identity.",
+    "stakes": "A dissociation would establish phase timing as a binding code for episodic order, whereas failure would favour rate-based or recurrent hippocampal sequence construction.",
+    "gap": "Septal pacing approached the required physiological dissociation but did not test remembered event order. The key rival is that recurrent CA1 coordination, not MEC phase coding, constructs behavioural sequences.",
+    "credit": "Robinson [1] showed in rats that MEC inactivation impaired CA1 temporal coding and across-delay memory while sparing spatial and object coding. Lepperød [2] dissociated temporal from spatial grid firing through septal pacing in rodents. Feng [3] found rat CA1 phase precession before experience-dependent theta sequences, showing single-cell precession alone is insufficient.",
+    "test": "Across counterbalanced sessions, compare phase-disrupting septal pacing with frequency-matched pacing that preserves natural phase relationships and sham trials during a route containing fixed locations but variable object order. Treat the animal as the unit. Verify unchanged MEC rate maps, field positions, speed, and item decoding. Primary endpoints are CA1 theta-sequence order, later order judgements, and place recognition. Freeze inclusion thresholds before decoding and score every traversed sequence to prevent favourable-lap selection.",
+    "defeat": "The claim is refuted if phase precession is strongly reduced while rate maps remain stable yet CA1 sequence order and behavioural order memory remain within a narrow prespecified equivalence margin. Altered speed or field stability would make the test inconclusive.",
+    "invite": "Provide paired grid-cell, CA1 ensemble, and order-memory datasets under theta perturbations that preserve spatial tuning and behavioural sampling."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"grid\" AND TITLE_ABS:\"phase\" AND TITLE_ABS:\"precession\" AND TITLE_ABS:\"order\")",
+      "hits": 1,
+      "sample": [
+        "33720421"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"entorhinal\" AND (TITLE_ABS:\"temporal\" OR TITLE_ABS:\"sequence\" OR TITLE_ABS:\"memory\"))",
+      "hits": 5002,
+      "sample": [
+        "43098258",
+        "43203933",
+        "43183617",
+        "42441402",
+        "43183934",
+        "43045653",
+        "43191033",
+        "43142215",
+        "42346090",
+        "43183870",
+        "43184489",
+        "42854625",
+        "43034711",
+        "42635983",
+        "42607680",
+        "43203820",
+        "43184361",
+        "42617440"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"entorhinal\" AND (TITLE_ABS:\"temporal\" AND TITLE_ABS:\"sequence\" AND TITLE_ABS:\"memory\"))",
+      "hits": 38,
+      "sample": [
+        "40781236",
+        "39322671",
+        "39746924",
+        "39169063",
+        "32530378",
+        "33725124",
+        "31383256",
+        "35739096",
+        "38349651",
+        "31412236",
+        "31334573",
+        "33053416",
+        "31251890",
+        "28888031",
+        "36533348",
+        "29628321",
+        "26286654",
+        "32459130"
+      ]
+    }
+  ]
+}

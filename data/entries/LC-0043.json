@@ -1,0 +1,95 @@
+{
+  "schema": 2,
+  "id": "LC-0043",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Receptors, synapses and ion channels",
+  "topic": "complement-synapses",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0826"
+  ],
+  "sources": [
+    "30718903",
+    "26814963",
+    "38301948",
+    "42200314"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Complement synapses",
+    "title": "Is high C4A pruning actually C1q-dependent?",
+    "claim": "In human cortical neuron-microglia systems, increased neuronal C4A will amplify excitatory synapse engulfment only when synaptic C1q deposition is concurrently high, making C1q blockade ineffective in high-C4A cultures lacking that local initiating signal.",
+    "stakes": "This challenges genotype-only complement stratification and tests whether C4A dosage or the assembled local classical pathway is the mechanistically relevant pruning state.",
+    "gap": "The closest cellular work did not factorially separate C4A from C1q deposition. Lower human C1q conflicts with a universal C1q-excess model and motivates a local-deposition rather than diagnosis-based mechanism.",
+    "credit": "Sellgren [1] demonstrated increased microglial synapse elimination in schizophrenia-derived cellular models. Sekar [2] linked C4 structural variation to schizophrenia risk and showed C4-dependent synaptic effects in mice. Koskuvi [3] found lower prefrontal C1QA expression and lower CSF C1q in psychosis cohorts, a human association that does not establish pruning causality. Salter [4] found context-dependent C3 independence in mouse hippocampal pruning. That result cautions against assuming a universal complement requirement.",
+    "test": "Use isogenic human cortical neuron-microglia co-cultures crossing low and high neuronal C4A with inducibly low and high C1q availability. The culture batch is the unit. Compare selective C1q blockade with matched inactive control and quantify synaptic C1q and C3 deposition, microglial engulfment, excitatory synapse density, and network synchrony. Randomize wells, blind image segmentation, balance differentiations across genotypes, and analyse all prespecified maturation-qualified batches. Clinical biomarker associations remain stratification evidence, not causal proof.",
+    "defeat": "The interaction model is refuted if C1q blockade preserves synapses equally across low and high local C1q deposition, or if C4A-driven engulfment persists without detectable classical-pathway deposition. Poor microglial maturation would be inconclusive.",
+    "invite": "Share isogenic complement perturbation datasets with matched synaptic deposition, engulfment, and electrophysiology rather than diagnosis labels alone."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"C4A\" AND TITLE_ABS:\"C1q\" AND TITLE_ABS:\"synapse\" AND TITLE_ABS:\"pruning\")",
+      "hits": 1,
+      "sample": [
+        "37234916"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"complement\" AND (TITLE_ABS:\"microglia\" OR TITLE_ABS:\"schizophrenia\" OR TITLE_ABS:\"synapses\"))",
+      "hits": 2467,
+      "sample": [
+        "42200314",
+        "42737971",
+        "42531937",
+        "43192455",
+        "43179290",
+        "41903141",
+        "42732533",
+        "42082816",
+        "43115418",
+        "43053935",
+        "41846053",
+        "42992581",
+        "42931140",
+        "42276261",
+        "42633658",
+        "40382320",
+        "42244505",
+        "42652171"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"complement\" AND (TITLE_ABS:\"microglia\" AND TITLE_ABS:\"schizophrenia\" AND TITLE_ABS:\"synapses\"))",
+      "hits": 12,
+      "sample": [
+        "42737971",
+        "38700080",
+        "38552925",
+        "36527956",
+        "36683435",
+        "33192308",
+        "31161981",
+        "31906973",
+        "27956744",
+        "30698566",
+        "26880628",
+        "24485715"
+      ]
+    }
+  ]
+}

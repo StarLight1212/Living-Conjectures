@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "LC-0035",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Antidepressant pharmacology and affective neuroscience",
+  "topic": "reinforcement-learning",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0623"
+  ],
+  "sources": [
+    "31462766",
+    "30220263",
+    "29352029"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "reinforcement learning",
+    "title": "Do antidepressants produce distinct learning trajectories before improvement?",
+    "claim": "Escitalopram benefit will be forecast by week-one reduction in punishment over-weighting, whereas bupropion benefit will be forecast by reward-learning recovery between weeks two and six, not by an early reward increase.",
+    "stakes": "A verified temporal double dissociation would challenge treatment-agnostic biomarker models and distinguish early serotonergic bias correction from delayed catecholaminergic restoration of reward learning.",
+    "gap": "Existing studies used different tasks, drugs, and sampling times and rarely estimated signed learning rates. The rival model predicts one general early positive-bias marker across antidepressant classes.",
+    "credit": "Greenberg [1] linked reward-related ventral striatal activity to differential sertraline versus placebo outcomes in depressed participants. Allen [2] found that two-week reward-sensitivity change predicted later escitalopram improvement. Walsh [3] observed open-label bupropion worsening reward processing by week two before normalization at week six, limiting any simple early-reward account.",
+    "test": "Randomize unmedicated depressed participants to escitalopram, bupropion, or placebo and repeat one preregistered probabilistic task at baseline and weeks one, two, and six. The participant is the unit. Estimate reward and punishment learning separately, controlling practice, plasma exposure, early symptom change, and expectancy. Predict week-eight depression and anhedonia in a locked held-out cohort, retaining all randomized participants and testing drug-by-trajectory interactions rather than responder-selected contrasts.",
+    "defeat": "The claim is refuted if the same early learning trajectory predicts both active drugs, or if punishment and reward trajectories add no out-of-sample information beyond early symptoms. Unreliable task parameters or inadequate exposure separation are inconclusive.",
+    "invite": "Share repeated trial-level choice data and week-eight outcomes for external hierarchical modelling and preregistered replication."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"escitalopram\" AND TITLE_ABS:\"punishment\" AND TITLE_ABS:\"learning\" AND TITLE_ABS:\"response\")",
+      "hits": 2,
+      "sample": [
+        "22824190",
+        "26462571"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"antidepressant\" AND (TITLE_ABS:\"reward\" OR TITLE_ABS:\"learning\" OR TITLE_ABS:\"trajectories\"))",
+      "hits": 1946,
+      "sample": [
+        "42901533",
+        "42763342",
+        "43064243",
+        "42664168",
+        "42491374",
+        "42928272",
+        "41961097",
+        "43114795",
+        "42456936",
+        "42972007",
+        "42945437",
+        "42979337",
+        "42653771",
+        "39226534",
+        "43078280",
+        "43045823",
+        "42431873",
+        "43110996"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"antidepressant\" AND (TITLE_ABS:\"reward\" AND TITLE_ABS:\"learning\" AND TITLE_ABS:\"trajectories\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}

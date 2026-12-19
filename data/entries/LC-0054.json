@@ -1,0 +1,97 @@
+{
+  "schema": 2,
+  "id": "LC-0054",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurovascular coupling, interoception and aging",
+  "topic": "cortical-autonomic-control",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q1025"
+  ],
+  "sources": [
+    "30815964",
+    "33783847",
+    "1513461"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Cortical autonomic control",
+    "title": "Does insular connectivity outperform anatomy in predicting cardiac response sign?",
+    "claim": "Across human insular stimulation sites, the sign and latency of cardiac change will be predicted more accurately by each site's evoked connectivity to autonomic and salience nodes than by hemisphere or anterior-posterior coordinate alone.",
+    "stakes": "This tests whether cortical cardiac control is organised as a distributed network rather than a fixed lateralised or anterior-posterior insular map.",
+    "gap": "Existing maps classify electrode coordinates but do not test whether trial-level network recruitment explains contradictory response signs. The rival model assigns cardiac polarity directly to insular hemisphere or subregion.",
+    "credit": "Chouchou [1] mapped posterior tachycardic and more anterior bradycardic sites while finding bilateral overlap. Sanchez-Larsen [2] observed heart-rate and cardiac-output decreases after stimulation of either insula. Oppenheimer [3] reported left-bradycardic and right-tachycardic predominance in five surgical patients, establishing the influential lateralisation precedent.",
+    "test": "In prospectively enrolled participants already undergoing clinically indicated intracranial monitoring, pair pre-specified insular stimulations with cortico-cortical evoked responses and beat-resolved cardiac measures without additional implantation. Use participant as the unit and cross-validated prediction of heart-rate change as the endpoint. Compare connectivity, coordinate and combined models against sham and non-insular stimulation, stratify medication and baseline autonomic state, and lock features before outcomes are examined. Associations would not establish normal physiological causation.",
+    "defeat": "Connectivity organisation is refuted if held-out cardiac responses are predicted equally or better by coordinates alone, with adequate connectivity coverage. Sparse sampling or medication-dependent instability would be inconclusive, not evidence for either map.",
+    "invite": "Provide stimulation-level coordinates, evoked-connectivity matrices and cardiac waveforms, including null responses, from independently monitored cohorts."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"insula\" AND TITLE_ABS:\"connectivity\" AND TITLE_ABS:\"cardiac\" AND TITLE_ABS:\"stimulation\")",
+      "hits": 4,
+      "sample": [
+        "41083116",
+        "33041747",
+        "2085734",
+        "7696133"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"cortical\" AND (TITLE_ABS:\"autonomic\" OR TITLE_ABS:\"network\" OR TITLE_ABS:\"mapping\"))",
+      "hits": 33668,
+      "sample": [
+        "42691690",
+        "42432010",
+        "43141079",
+        "43180138",
+        "43139648",
+        "43197828",
+        "42323184",
+        "42669223",
+        "40819828",
+        "42987538",
+        "42784527",
+        "43183497",
+        "42703558",
+        "42962240",
+        "42801310",
+        "43168433",
+        "42824110",
+        "42827990"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"cortical\" AND (TITLE_ABS:\"autonomic\" AND TITLE_ABS:\"network\" AND TITLE_ABS:\"mapping\"))",
+      "hits": 12,
+      "sample": [
+        "42691690",
+        "43139648",
+        "40819828",
+        "41535604",
+        "38512722",
+        "35074504",
+        "32941690",
+        "32562780",
+        "29146466",
+        "24718287",
+        "15653000",
+        "10454279"
+      ]
+    }
+  ]
+}

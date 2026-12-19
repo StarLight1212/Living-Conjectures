@@ -1,0 +1,97 @@
+{
+  "schema": 2,
+  "id": "LC-0027",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Depression interventions and behavioral learning",
+  "topic": "stimulation-neurochemistry",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0514"
+  ],
+  "sources": [
+    "26900793",
+    "34479176"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "stimulation neurochemistry",
+    "title": "Does an ordered Glx-to-GABA transition mark durable rTMS response?",
+    "claim": "During effective left-DLPFC rTMS for treatment-resistant depression, an early target-local Glx rise will precede a later sgACC GABA rise, and only this ordered within-person transition will predict sustained anhedonia improvement beyond nonspecific metabolite drift.",
+    "stakes": "The result would determine whether rTMS response reflects a staged excitatory-to-inhibitory transition or merely parallel, spatially diffuse metabolic changes accompanying improvement.",
+    "gap": "Neither study resolved early versus late changes or sampled target and sgACC repeatedly. The rival model predicts simultaneous or diffuse shifts driven by time, medication, scanner drift, or symptom improvement.",
+    "credit": "Dubin [1] found increased medial prefrontal GABA after five weeks of open-label left-DLPFC rTMS in major depression. Godfrey [2] found no GABA change and Glx increases in the left prefrontal and right motor voxels unrelated to response after four weeks, establishing that endpoint metabolite shifts can be spatially nonspecific.",
+    "test": "Randomise treatment-resistant depressed participants to active or sham left-DLPFC stimulation. Acquire harmonised edited MRS from the target, sgACC, and motor-control voxel at baseline, after the first session, mid-course, endpoint, and follow-up. The participant is the unit. Pre-register an ordered latent-change model and sustained anhedonia endpoint. Use phantom correction, blinded spectroscopy quality control, fixed voxel rules, and held-out validation to prevent post hoc responder or time-point selection.",
+    "defeat": "The conjecture is refuted if active stimulation produces no reproducible temporal ordering, or if ordering occurs equally in sham and control voxels. Imprecise sgACC estimates or excessive missing scans would be inconclusive rather than negative evidence.",
+    "invite": "Contribute longitudinal edited-MRS datasets with session timing, voxel masks, sham assignment, anhedonia measures, and blinded spectral-quality flags."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"rTMS\" AND TITLE_ABS:\"sequential\" AND TITLE_ABS:\"MRS\" AND TITLE_ABS:\"metabolites\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"depression\" AND (TITLE_ABS:\"stimulation\" OR TITLE_ABS:\"GABA\" OR TITLE_ABS:\"glutamate\"))",
+      "hits": 27114,
+      "sample": [
+        "42768091",
+        "42675468",
+        "42933530",
+        "42963371",
+        "42001086",
+        "42309222",
+        "41684636",
+        "41838973",
+        "41473990",
+        "43062894",
+        "41611936",
+        "41498987",
+        "40199850",
+        "42501328",
+        "40943937",
+        "42716522",
+        "42278495",
+        "42567808"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"depression\" AND (TITLE_ABS:\"stimulation\" AND TITLE_ABS:\"GABA\" AND TITLE_ABS:\"glutamate\"))",
+      "hits": 175,
+      "sample": [
+        "42675468",
+        "42001086",
+        "41684636",
+        "41498987",
+        "40199850",
+        "41823834",
+        "41102541",
+        "40774517",
+        "42036566",
+        "42908446",
+        "42336781",
+        "40884738",
+        "38711875",
+        "39768666",
+        "36195440",
+        "35909445",
+        "38513970",
+        "36699526"
+      ]
+    }
+  ]
+}

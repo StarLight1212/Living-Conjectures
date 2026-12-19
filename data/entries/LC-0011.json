@@ -1,0 +1,84 @@
+{
+  "schema": 2,
+  "id": "LC-0011",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Memory and learning circuits",
+  "topic": "cerebellostriatal-learning",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0134"
+  ],
+  "sources": [
+    "30044222",
+    "30087345",
+    "38514616"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Cerebellostriatal learning",
+    "title": "Does cerebellar output solve delayed striatal credit assignment?",
+    "claim": "When feedback is delayed, outcome-locked deep-cerebellar output through intralaminar thalamus will selectively reactivate the striatal ensemble representing the immediately preceding action, and pathway strength will predict trial-specific updating rather than movement quality or global reward responsiveness.",
+    "stakes": "This would assign a computational role to cerebellostriatal communication and challenge models in which striatal eligibility traces alone bridge action-outcome delays.",
+    "gap": "These studies establish connectivity and learning necessity but not delayed credit assignment. The rival model attributes updating entirely to local striatal eligibility traces, with cerebellar activity reflecting prediction or movement.",
+    "credit": "Pidoux [1] mapped a cerebellum-thalamus-basal-ganglia route in zebra finches and linked cerebellar integrity to vocal learning. Xiao [2] established mouse deep-cerebellar output through intralaminar thalamus to striatal projection neurons and cholinergic interneurons. Sendhilnathan [3] showed that primate posterior lateral cerebellar inactivation impaired new visuomotor association learning while sparing practiced performance and movement parameters.",
+    "test": "Use an animal choice task in which identical actions receive feedback after independently varied delays. Record deep cerebellar, intralaminar thalamic, and striatal populations while comparing outcome-locked pathway suppression with action-locked, yoked-outcome, and immediate-feedback controls. The animal is the unit. Primary endpoints are reactivation of the preceding action ensemble and the next-trial policy update. Predefine action decoders on separate trials and include rewarded and unrewarded outcomes to distinguish credit assignment from reward arousal.",
+    "defeat": "The claim is refuted if pathway suppression leaves delay-dependent action-ensemble reinstatement and next-choice updating intact within tight equivalence bounds. Reduced movement quality or generalized reward responses would be inconclusive because they do not isolate temporal credit.",
+    "invite": "Contribute simultaneous cerebellar-thalamic-striatal recordings with variable feedback delays, decoded actions, outcomes, and subsequent choices for cross-species replication."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"cerebellostriatal\" AND TITLE_ABS:\"delayed\" AND TITLE_ABS:\"credit\" AND TITLE_ABS:\"assignment\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"cerebellar\" AND (TITLE_ABS:\"thalamic\" OR TITLE_ABS:\"reinforcement\" OR TITLE_ABS:\"learning\"))",
+      "hits": 5830,
+      "sample": [
+        "43117511",
+        "42017796",
+        "42551537",
+        "42742800",
+        "42875183",
+        "43132167",
+        "43014536",
+        "42762355",
+        "43044311",
+        "42463501",
+        "42209265",
+        "41174359",
+        "42419763",
+        "42877089",
+        "42393033",
+        "42918585",
+        "41785125",
+        "42449865"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"cerebellar\" AND (TITLE_ABS:\"thalamic\" AND TITLE_ABS:\"reinforcement\" AND TITLE_ABS:\"learning\"))",
+      "hits": 4,
+      "sample": [
+        "42551537",
+        "29439750",
+        "11382397",
+        "10213096"
+      ]
+    }
+  ]
+}

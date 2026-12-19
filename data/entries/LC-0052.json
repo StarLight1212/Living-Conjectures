@@ -1,0 +1,115 @@
+{
+  "schema": 2,
+  "id": "LC-0052",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurovascular coupling, interoception and aging",
+  "topic": "neurovascular-fluid-dynamics",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q1012"
+  ],
+  "sources": [
+    "37264158",
+    "32819402",
+    "31810839"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Neurovascular fluid dynamics",
+    "title": "When do vascular waves pump rather than mix perivascular fluid?",
+    "claim": "In awake cortex, neurovascular dilations will generate net downstream perivascular transport only when cumulative phase lag along an arteriole exceeds a geometry-dependent threshold, whereas near-synchronous or bidirectionally propagating diameter waves will increase local dispersion without directional displacement.",
+    "stakes": "This would determine whether vascular dynamics support directional clearance or merely mixing, challenging interpretations that equate faster tracer movement with net waste export.",
+    "gap": "What remains open is whether net displacement requires a spatial gradient in phase when oscillation amplitude is held fixed. The rival impedance-pumping model predicts directional transport from local deformation without requiring a propagating dilation wave.",
+    "credit": "Holstein-Rønsbo [1] showed that sensory-evoked diameter changes accelerate periarterial influx and clearance in mice. Kedarasetti [2] predicted that local dilation produces exchange but not directional flow when tissue compliance is represented. van Veluw [3] associated spontaneous vasomotion with paravascular dextran clearance in awake mice without resolving wave direction.",
+    "test": "Map complete pial-to-penetrating arteriole branches in awake mice while measuring diameter phase and labelled-particle trajectories during sensory-evoked, spontaneous and phase-scrambled vascular oscillations matched for diameter amplitude. Treat mouse as the primary unit and net axial displacement per cycle as the primary endpoint. Include stationary-particle and motion controls, quantify dispersion separately, preregister the phase threshold model and analyse every adequately imaged branch rather than selecting responsive vessels.",
+    "defeat": "The conjecture is refuted if matched oscillations produce the same directional displacement regardless of accumulated phase, or if synchronous dilation pumps equally well. Unresolved particle tracking or insufficient phase variation would be inconclusive rather than supportive.",
+    "invite": "Contribute simultaneous vessel-diameter and perivascular-particle recordings containing full branch geometry, including null and bidirectional wave episodes."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"vascular\" AND TITLE_ABS:\"phase\" AND TITLE_ABS:\"perivascular\" AND TITLE_ABS:\"transport\")",
+      "hits": 16,
+      "sample": [
+        "42747694",
+        "42463037",
+        "42401170",
+        "42080090",
+        "41595694",
+        "42910085",
+        "32879313",
+        "30998132",
+        "29508375",
+        "26661239",
+        "25075352",
+        "17644753",
+        "7714241",
+        "1489509",
+        "9160469",
+        "2866663"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"neurovascular\" AND (TITLE_ABS:\"coupling\" OR TITLE_ABS:\"cerebrospinal\" OR TITLE_ABS:\"flow\"))",
+      "hits": 5225,
+      "sample": [
+        "43055309",
+        "43048831",
+        "42853094",
+        "42623473",
+        "43015638",
+        "42679014",
+        "42819782",
+        "41949316",
+        "43184465",
+        "42726307",
+        "42201161",
+        "42718425",
+        "42104080",
+        "43170054",
+        "42520264",
+        "43064600",
+        "42321396",
+        "42339851"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"neurovascular\" AND (TITLE_ABS:\"coupling\" AND TITLE_ABS:\"cerebrospinal\" AND TITLE_ABS:\"flow\"))",
+      "hits": 23,
+      "sample": [
+        "43055309",
+        "42819782",
+        "42726307",
+        "42321396",
+        "41849399",
+        "42487689",
+        "41076504",
+        "41372777",
+        "41058039",
+        "40215558",
+        "36996009",
+        "35995628",
+        "37822511",
+        "37264158",
+        "39753161",
+        "33108278",
+        "35570287",
+        "35080375"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "LC-0033",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Antidepressant pharmacology and affective neuroscience",
+  "topic": "extracellular-matrix",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0614"
+  ],
+  "sources": [
+    "27806991",
+    "36740723",
+    "34233180"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "extracellular matrix",
+    "title": "Does ketamine response depend on matrix signalling rather than net abundance?",
+    "claim": "Sustained ketamine-like effects require intact ventral hippocampal PNN signalling through PTPσ–TRKB coupling, while cortical PNN abundance may fall, remain stable, or recover without determining behavioural maintenance.",
+    "stakes": "The result would decide whether PNN removal itself opens therapeutic plasticity or whether region-specific matrix signalling preserves the synapses needed to retain an induced change.",
+    "gap": "Closest studies measured different regions, exposures, and outcomes. None separated matrix abundance from PNN-dependent receptor signalling. The rival model predicts that behavioural persistence scales directly with transient PNN removal.",
+    "credit": "Donegan [1] found that ventral hippocampal PNN degradation abolished one-week ketamine effects in rats while sparing acute effects. Cannarozzo [2] observed mouse visual plasticity and disrupted PTPσ–TRKB interaction without reduced PNN abundance. Venturino [3] showed that repeated anaesthetic ketamine caused microglia-dependent cortical PNN loss, establishing a dose and region boundary.",
+    "test": "Cross ketamine exposure with region-restricted disruption of PNN structure or PTPσ–TRKB coupling in ventral hippocampus and visual cortex, using the mouse as the unit. Include vehicle, inactive molecular control, and an antidepressant-metabolite comparator. Quantify blinded day-1 and day-7 behaviour, PNN abundance, TRKB phosphorylation, and synaptic retention. Allocate animals before baseline measurement and retain all regions and endpoints under a prespecified multilevel analysis.",
+    "defeat": "The conjecture fails if sustained behaviour tracks PNN loss across regions while verified PTPσ–TRKB disruption has no independent effect. Global sickness, failed target engagement, or discordant assays without behavioural replication would remain inconclusive.",
+    "invite": "Contribute paired regional PNN, TRKB-signalling, and longitudinal behavioural datasets from identical animals and exposure schedules."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND TITLE_ABS:\"PNN\" AND TITLE_ABS:\"PTPsigma\" AND TITLE_ABS:\"TRKB\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND (TITLE_ABS:\"perineuronal\" OR TITLE_ABS:\"net\" OR TITLE_ABS:\"plasticity\"))",
+      "hits": 626,
+      "sample": [
+        "42571376",
+        "42995390",
+        "43064727",
+        "43170630",
+        "40999235",
+        "43015122",
+        "42477312",
+        "43198421",
+        "42892539",
+        "43131784",
+        "42053572",
+        "42060723",
+        "41633835",
+        "43072485",
+        "42287566",
+        "41825507",
+        "42785079",
+        "43085715"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND (TITLE_ABS:\"perineuronal\" AND TITLE_ABS:\"net\" AND TITLE_ABS:\"plasticity\"))",
+      "hits": 2,
+      "sample": [
+        "40999235",
+        "34950889"
+      ]
+    }
+  ]
+}

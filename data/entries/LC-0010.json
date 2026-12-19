@@ -1,0 +1,100 @@
+{
+  "schema": 2,
+  "id": "LC-0010",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Memory and learning circuits",
+  "topic": "thalamofrontal-working-memory",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0123"
+  ],
+  "sources": [
+    "28481349",
+    "28467827",
+    "27934762"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Thalamofrontal working memory",
+    "title": "Can a timed thalamic pulse restore disrupted working-memory content?",
+    "claim": "After a brief delay-period PFC interruption, a content-neutral mediodorsal thalamic pulse will restore the pre-interruption PFC population trajectory and choice accuracy only within a narrow network-phase window, not as a monotonic function of pulse strength.",
+    "stakes": "This distinguishes thalamic reinstatement of a latent cortical state from generic excitability amplification and from working memory requiring uninterrupted persistent firing.",
+    "gap": "The unresolved test is whether phase-specific thalamic input recovers the original content following a cortical interruption. Generic amplification predicts dose dependence, whereas latent-state reinstatement predicts trajectory-specific recovery restricted to an endogenous phase window.",
+    "credit": "Bolkan [1] showed that mouse MD-to-PFC input sustains delay activity and working-memory performance. Schmitt [2] showed mouse MD amplifies rule-specific PFC connectivity without carrying the rule itself. Rose [3] found that targeted stimulation transiently reactivated unattended working-memory representations in healthy humans, supporting latent content without identifying a thalamic mechanism.",
+    "test": "In mice performing a delayed two-rule choice, introduce the same brief PFC interruption on every perturbation trial, then compare equal-energy MD pulses delivered across predefined network phases with sham, off-window, and neighbouring-thalamus controls. The animal is the primary unit. Quantify alignment of the recovered PFC trajectory to its own pre-interruption content, rule decoding, and accuracy. Use held-out decoders, balanced rule labels, and all perturbation trials to guard against selecting apparent recoveries.",
+    "defeat": "The conjecture is refuted if recovery scales only with evoked firing or pulse strength and lacks phase-specific, content-matched trajectory restoration. Failure to preserve a decodable trace before interruption would be inconclusive because no latent state was available for rescue.",
+    "invite": "Share thalamofrontal perturbation datasets containing phase, pulse energy, single-trial population trajectories, decoded content, and behavioural outcomes."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"mediodorsal\" AND TITLE_ABS:\"thalamus\" AND TITLE_ABS:\"memory\" AND TITLE_ABS:\"reinstatement\")",
+      "hits": 1,
+      "sample": [
+        "29100991"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"prefrontal\" AND (TITLE_ABS:\"latent\" OR TITLE_ABS:\"working\" OR TITLE_ABS:\"memory\"))",
+      "hits": 16476,
+      "sample": [
+        "42265093",
+        "42608525",
+        "42896521",
+        "43098339",
+        "43037717",
+        "41702900",
+        "43151616",
+        "42733214",
+        "41989106",
+        "42761422",
+        "42685693",
+        "42519445",
+        "42569487",
+        "43077901",
+        "42769896",
+        "42823824",
+        "42047977",
+        "42477323"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"prefrontal\" AND (TITLE_ABS:\"latent\" AND TITLE_ABS:\"working\" AND TITLE_ABS:\"memory\"))",
+      "hits": 25,
+      "sample": [
+        "41702900",
+        "42683292",
+        "42046231",
+        "41248844",
+        "40727321",
+        "39013291",
+        "38609413",
+        "32572236",
+        "34689034",
+        "29028935",
+        "28509625",
+        "26234757",
+        "23834492",
+        "26948072",
+        "23392844",
+        "30412514",
+        "21591026",
+        "23560106"
+      ]
+    }
+  ]
+}

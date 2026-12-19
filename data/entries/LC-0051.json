@@ -1,0 +1,96 @@
+{
+  "schema": 2,
+  "id": "LC-0051",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neuromodulation and rehabilitation",
+  "topic": "vagus-stroke-rehabilitation",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [],
+  "sources": [
+    "24553102",
+    "24818637",
+    "33894832"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Vagus stroke rehabilitation",
+    "title": "Does success-gated VNS outperform movement-paired VNS after stroke?",
+    "claim": "During chronic post-stroke upper-limb training, VNS gated by objectively successful movement correction will produce greater retained skill transfer than equal-dose VNS paired with a random subset of attempted movements or replayed independently of performance.",
+    "stakes": "This distinguishes reinforcement-like credit assignment from nonspecific arousal or permissive plasticity, determining whether behavioural contingency is the essential computational ingredient of paired VNS.",
+    "gap": "The pivotal human precedent tested active versus sham pairing, not which event deserves reinforcement. The rival model predicts that matched neuromodulator exposure during any engaged movement is sufficient regardless of success.",
+    "credit": "Khodaparast [1] restored rat forelimb performance when VNS accompanied successful rehabilitation movements but not when delivered after training. Hays [2] showed that timing and excess stimulation altered recovery in ischemic rats. Dawson [3] demonstrated benefit from rehabilitation-paired VNS in a blinded chronic-stroke trial, without isolating success contingency from movement pairing.",
+    "test": "Randomize chronic-stroke participants to success-gated, attempt-gated, or temporally replayed VNS with identical stimulation counts, therapy dose, task difficulty, and feedback. The participant is the unit. Define success from preregistered kinematic correction criteria rather than therapist judgement. Primary endpoints are retention and transfer to untrained object manipulation, with impairment scores secondary. Use concealed allocation, blinded assessors, intention-to-treat analysis, and automated logging of every attempted movement to prevent selective triggering or reporting.",
+    "defeat": "The conjecture fails if success-gated pairing provides no transfer advantage over attempt-gated pairing despite verified contingency separation, or replayed stimulation performs equivalently. Unequal engagement, task difficulty, or stimulation exposure would make null results inconclusive.",
+    "invite": "Share timestamped VNS, kinematics, trigger decisions, failed attempts, and untrained transfer outcomes from paired-rehabilitation cohorts or animal replications."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"success\" AND TITLE_ABS:\"gated\" AND TITLE_ABS:\"vagus\" AND TITLE_ABS:\"stimulation\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"paired\" AND (TITLE_ABS:\"VNS\" OR TITLE_ABS:\"stroke\" OR TITLE_ABS:\"rehabilitation\"))",
+      "hits": 4137,
+      "sample": [
+        "43002758",
+        "42876751",
+        "42559302",
+        "42447422",
+        "43076839",
+        "41988415",
+        "42367680",
+        "41823357",
+        "41834814",
+        "42146328",
+        "42168259",
+        "42023273",
+        "40633249",
+        "42163338",
+        "42730729",
+        "40459273",
+        "42063247",
+        "40309799"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"paired\" AND (TITLE_ABS:\"VNS\" AND TITLE_ABS:\"stroke\" AND TITLE_ABS:\"rehabilitation\"))",
+      "hits": 63,
+      "sample": [
+        "43002758",
+        "42876751",
+        "42559302",
+        "42447422",
+        "43076839",
+        "41988415",
+        "42367680",
+        "41823357",
+        "41834814",
+        "42146328",
+        "42023273",
+        "40633249",
+        "42163338",
+        "40459273",
+        "40309799",
+        "41467240",
+        "40329913",
+        "39028576"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "id": "LC-0023",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sleep, memory and dreaming",
+  "topic": "synaptic-homeostasis",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0416"
+  ],
+  "sources": [
+    "34001888",
+    "28154077",
+    "39119847"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Synaptic homeostasis",
+    "title": "Does sleep preserve synaptic rank rather than particular synapses?",
+    "claim": "After adult motor learning, sleep will lower absolute spine-surface GluA1 yet preserve or enlarge each task-relevant spine's within-branch percentile rank, and rank preservation will predict resistance to later interference better than spine identity or absolute receptor level.",
+    "stakes": "This would decide whether sleep protects a fixed engram subset or improves memory by competitive renormalisation of synaptic strengths within local neighbourhoods.",
+    "gap": "Miyamoto tested relative advantage but not whether ordinal rank outperforms synapse identity after competing learning. The rival fixed-engram model predicts survival or absolute strength, not rank, should dominate.",
+    "credit": "Miyamoto [1] tracked adult mouse motor-cortex spines and found global GluA1 loss with relative advantage for strongly learning-potentiated spines. Diering [2] identified Homer1a-dependent AMPA-receptor removal during mouse sleep. Liu [3] showed sleep-dependent MT3-receptor-mediated spine shrinkage in mouse medial entorhinal cortex with a spatial-memory boundary.",
+    "test": "Image the same adult mouse motor-cortex spines before learning, after learning, after sleep or matched wake, and after an overlapping interfering skill. Use hierarchical inference with spines nested within branches and animals. Compare cross-validated prediction of original-skill retention from post-sleep GluA1 percentile, absolute GluA1, and spine identity. Include non-overlapping-skill and untrained-branch controls. Freeze predictor definitions before behavioural unblinding and analyse all trackable spines with branch-level resampling.",
+    "defeat": "Refutation requires absolute GluA1 or stable spine identity to predict interference resistance reproducibly better than within-branch rank despite adequate rank variation. Uniform measurement compression or weak behavioural interference would leave the comparison inconclusive.",
+    "invite": "Contribute single-spine GluA1 trajectories linked to sequential-learning behaviour, including discarded fields and tracking-confidence scores."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND TITLE_ABS:\"GluA1\" AND TITLE_ABS:\"spine\" AND TITLE_ABS:\"rank\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"synaptic\" AND (TITLE_ABS:\"downscaling\" OR TITLE_ABS:\"memory\" OR TITLE_ABS:\"interference\"))",
+      "hits": 24122,
+      "sample": [
+        "42913314",
+        "42879336",
+        "43045487",
+        "43170130",
+        "43192723",
+        "43052403",
+        "43187625",
+        "42661025",
+        "42305625",
+        "43155079",
+        "42836280",
+        "43110005",
+        "42880584",
+        "42207663",
+        "42825759",
+        "42458823",
+        "42994772",
+        "42971434"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"synaptic\" AND (TITLE_ABS:\"downscaling\" AND TITLE_ABS:\"memory\" AND TITLE_ABS:\"interference\"))",
+      "hits": 1,
+      "sample": [
+        "33488465"
+      ]
+    }
+  ]
+}

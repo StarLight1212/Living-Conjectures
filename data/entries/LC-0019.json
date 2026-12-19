@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "id": "LC-0019",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Insomnia, arousal and circadian biology",
+  "topic": "respiratory-arousal",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0323"
+  ],
+  "sources": [
+    "25669181",
+    "30794310",
+    "27784404"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "respiratory arousal",
+    "title": "Does respiratory effort trajectory outperform terminal pressure in predicting arousal?",
+    "claim": "During spontaneous N2 obstructive events, breath-to-breath growth rate and cumulative respiratory effort will predict cortical arousal probability more accurately than terminal effort, oxygen nadir, or event duration, without implying a universal physiological threshold.",
+    "stakes": "The result would decide between trajectory integration and fixed-threshold accounts of respiratory arousal, changing how mechanistic OSA phenotypes are defined without assuming identical thresholds across people.",
+    "gap": "Existing studies disagree over terminal thresholds and focus on event endpoints or arousal intensity. They have not prospectively compared full effort trajectories with endpoint models for binary arousal prediction using event-matched validation.",
+    "credit": "Xiao [1] found wide terminal diaphragm-drive variation and no fixed drive threshold separating arousing from nonarousing events. Li [2] found arousing events had more negative epiglottic pressure despite marked within-person variability. Amatoury [3] linked induced-arousal intensity to temporal pressure dynamics while separating intensity from terminal stimulus magnitude.",
+    "test": "In a prospective noninvasive polysomnography cohort with obstructive sleep apnoea, quantify each spontaneous N2 event using nasal flow, respiratory inductance, surface respiratory electromyography, oxygenation, and EEG. Use hierarchical inference with events nested within participants. Predefine trajectory slope, cumulative effort, terminal effort, duration, and oxygen features. Compare nested models with participant-held-out validation and within-person event matching. Include consecutive eligible events rather than selected exemplars, and use spontaneous nonrespiratory arousals as a negative control for respiratory-feature specificity. Truncate every predictor at the forecast time. Use terminal values only in the separate retrospective analysis.",
+    "defeat": "The conjecture is defeated if endpoint-only models equal or exceed trajectory models across held-out participants and within-person matches. Weak discrimination from noisy noninvasive effort measurements is inconclusive unless measurement reliability meets the preregistered threshold.",
+    "invite": "Provide consecutive-event respiratory waveforms with adjudicated arousal labels, including nonarousing obstructions and spontaneous arousal controls, for external validation."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"respiratory\" AND TITLE_ABS:\"effort\" AND TITLE_ABS:\"trajectory\" AND TITLE_ABS:\"arousal\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"obstructive\" AND (TITLE_ABS:\"sleep\" OR TITLE_ABS:\"arousal\" OR TITLE_ABS:\"threshold\"))",
+      "hits": 49794,
+      "sample": [
+        "42807829",
+        "42114981",
+        "43000625",
+        "41813440",
+        "42490406",
+        "42725829",
+        "42912997",
+        "42522982",
+        "42965722",
+        "42435144",
+        "43055718",
+        "42574896",
+        "42342267",
+        "43046277",
+        "42599341",
+        "42824487",
+        "43040265",
+        "42679758"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"obstructive\" AND (TITLE_ABS:\"sleep\" AND TITLE_ABS:\"arousal\" AND TITLE_ABS:\"threshold\"))",
+      "hits": 309,
+      "sample": [
+        "42807829",
+        "42114981",
+        "43000625",
+        "41813440",
+        "42490406",
+        "42725829",
+        "42965722",
+        "42435144",
+        "43055718",
+        "42574896",
+        "42342267",
+        "42599341",
+        "42824487",
+        "42679758",
+        "41192090",
+        "43064589",
+        "42843108",
+        "42797407"
+      ]
+    }
+  ]
+}

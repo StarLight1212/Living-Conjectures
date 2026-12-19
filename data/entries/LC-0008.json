@@ -1,0 +1,86 @@
+{
+  "schema": 2,
+  "id": "LC-0008",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Memory and learning circuits",
+  "topic": "hippocampal-consolidation",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0114"
+  ],
+  "sources": [
+    "39321790",
+    "30461365",
+    "28426128"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Hippocampal consolidation",
+    "title": "Do dentate spikes trade item separation for relational transfer?",
+    "claim": "Post-learning dentate spikes will preferentially merge neural representations of episodes sharing latent structure, improving rule transfer while increasing confusion between similar episode-specific details, rather than uniformly strengthening or weakening memory.",
+    "stakes": "This tests whether dentate spikes implement relational integration, replacing the prevailing single-axis interpretation of their effects as either consolidation or pattern-separation failure.",
+    "gap": "The closest work measured flexibility or discrimination in separate tasks. It did not test their predicted within-animal trade-off, leaving a rival account based on global consolidation strength equally viable.",
+    "credit": "McHugh [1] showed that offline reactivation during dentate spikes supports flexible memory in rodents. Lensu [2] found that spike-contingent disruption after learning improved pattern separation in rats. Nokia [3] found that comparable disruption retarded associative learning, establishing that dentate spikes are not uniformly beneficial across memory demands.",
+    "test": "Use a preregistered rodent task containing episodes with a shared hidden rule and matched unique details. Compare closed-loop dentate-spike disruption with yoked quiet-period stimulation and unperturbed controls. The animal is the primary unit. Measure transfer to novel rule-consistent episodes, lure discrimination, and cross-episode dentate ensemble convergence. The conjecture requires coupled loss of transfer and improved detail separation, not a general performance shift. Analyse all trained episodes with fixed similarity metrics.",
+    "defeat": "It is refuted if dentate-spike disruption moves transfer and lure discrimination in the same direction while ensemble convergence tracks overall memory strength. Poor learning or ineffective event targeting would be inconclusive rather than evidence against integration.",
+    "invite": "Share dentate-spike recordings from tasks containing both relational transfer and matched lure discrimination, including trial-level errors and ensemble activity."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"dentate\" AND TITLE_ABS:\"spikes\" AND TITLE_ABS:\"relational\" AND TITLE_ABS:\"transfer\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"offline\" AND (TITLE_ABS:\"hippocampal\" OR TITLE_ABS:\"flexible\" OR TITLE_ABS:\"memory\"))",
+      "hits": 1125,
+      "sample": [
+        "43198639",
+        "43078099",
+        "42493550",
+        "42695985",
+        "41616770",
+        "42232837",
+        "42419296",
+        "41820109",
+        "42855114",
+        "42754928",
+        "41870316",
+        "42118845",
+        "42225066",
+        "42869013",
+        "40603846",
+        "41087169",
+        "39321790",
+        "42247532"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"offline\" AND (TITLE_ABS:\"hippocampal\" AND TITLE_ABS:\"flexible\" AND TITLE_ABS:\"memory\"))",
+      "hits": 6,
+      "sample": [
+        "39321790",
+        "35907087",
+        "35870678",
+        "35277500",
+        "26799371",
+        "27895562"
+      ]
+    }
+  ]
+}

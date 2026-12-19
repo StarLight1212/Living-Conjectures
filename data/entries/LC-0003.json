@@ -1,0 +1,92 @@
+{
+  "schema": 2,
+  "id": "LC-0003",
+  "revision": 2,
+  "field": "neuroscience",
+  "topic": "sleep",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0412",
+    "Q1011"
+  ],
+  "sources": [
+    "35798980",
+    "39788123",
+    "41055981",
+    "38741022"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "Founding edition"
+    },
+    {
+      "revision": 2,
+      "date": "2026-12-19",
+      "change": "Added an English search record and updated the public format."
+    }
+  ],
+  "en": {
+    "area": "Sleep physiology",
+    "title": "Can sleep move fluid without losing a memory?",
+    "claim": "At comparable vascular pulsation, separating noradrenergic peaks from spindle-rich intervals preserves memory without sacrificing net solute clearance. Overlap selectively costs memory.",
+    "stakes": "The decisive observation would be two nights with similar fluid transport and different memory retention solely as a function of event timing. This would put two proposed functions of sleep in a common experimental frame.",
+    "credit": "Kjaerby and colleagues [1] related descending norepinephrine phases to spindles and memory in mice. Hauglund and colleagues [2] linked slow vasomotion and clearance in mice. Uji and colleagues [3] related human sleep events to cerebrospinal fluid fluctuations. Miao and colleagues [4] reported reduced clearance during sleep using a different assay. The disagreement matters.",
+    "gap": "The discriminating prediction is a phase-dependent separation of two outcomes in the same animal. A common-arousal model predicts that both readouts track microarousals. A large inflow peak alone cannot establish net clearance.",
+    "test": "Compare counterbalanced, phase-shifted conditions in a single model with simultaneous norepinephrine, spindle and vessel measurements. Match total event burden, respiration, depth and microarousals. Measure retained item memory and loss of a specified tracer from a defined compartment with independent recovery accounting. Require memory superiority and clearance noninferiority jointly. Confirm timing can be changed without simply abolishing spindles.",
+    "defeat": "Retire the joint claim if a verified timing shift cannot preserve memory, or if memory improves only at a reproducible cost to clearance beyond the allowed margin. If only fluid oscillation was measured, the clearance question stays open.",
+    "invite": "The bottleneck is a validated transport endpoint. We invite fluid physicists and sleep laboratories to compare mass recovery and oscillation-based measures on shared traces."
+  },
+  "collection": "Founding questions",
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"norepinephrine\" AND TITLE_ABS:\"spindles\" AND TITLE_ABS:\"clearance\" AND TITLE_ABS:\"memory\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"spindle\" OR TITLE_ABS:\"clearance\"))",
+      "hits": 3127,
+      "sample": [
+        "42837645",
+        "43018772",
+        "43203505",
+        "43153801",
+        "42725793",
+        "43066394",
+        "42753649",
+        "43204097",
+        "43203804",
+        "43140623",
+        "42911024",
+        "42517681",
+        "42448662",
+        "42687137",
+        "43180727",
+        "42669240",
+        "42017829",
+        "42919667"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"spindle\" AND TITLE_ABS:\"clearance\"))",
+      "hits": 5,
+      "sample": [
+        "42837645",
+        "43018772",
+        "41580792",
+        "37548882",
+        "10476005"
+      ]
+    }
+  ]
+}

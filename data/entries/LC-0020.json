@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "LC-0020",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Insomnia, arousal and circadian biology",
+  "topic": "light-thermoregulation",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0338"
+  ],
+  "sources": [
+    "2020391",
+    "15677527",
+    "11849730",
+    "36854795"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "light thermoregulation",
+    "title": "Can proximal warming uncouple light-delayed sleep from melatonin suppression?",
+    "claim": "Under equal evening melanopic exposure, comfortable proximal skin warming will shorten objectively measured sleep-onset latency despite persistent melatonin suppression, whereas distal warming alone will not reliably rescue onset when proximal temperature and circadian phase are controlled.",
+    "stakes": "This would test whether light delays sleep partly through a thermoregulatory route separable from melatonin and correct the stronger claim that warming the feet alone is sufficient.",
+    "gap": "What remains open is whether proximal warming rescues sleep onset during the same light challenge despite persistent melatonin suppression. A common circadian-shift explanation predicts that the two changes remain linked.",
+    "credit": "Dijk [1] showed evening bright light elevated core temperature and delayed sleep onset in a human crossover study. Raymann [2] causally shortened onset with mild proximal warming but found distal warming ineffective. Kubota [3] linked nocturnal light-induced shifts in temperature and sleep propensity with melatonin suppression in healthy men. Schöllhorn [4] linked melanopic irradiance to screen-induced changes in sleep and melatonin, motivating light matching.",
+    "test": "Use a randomized within-person factorial crossover with dim or melanopic evening light and neutral, proximal, or distal warming within comfortable ranges. Use hierarchical inference with nights nested within participants. Fix posture, prior light history, meal timing, bedtime relative to dim-light melatonin onset, and thermal sensation. Primary endpoint is polysomnographic sleep-onset latency. Secondary endpoints are distal-to-proximal gradient, core temperature, and melatonin. Analyse all randomized nights and test the light-by-warming interaction rather than selecting responders.",
+    "defeat": "The claim is refuted if proximal warming does not materially reduce the light-induced onset delay or if any reduction tracks restored melatonin rather than thermal change. Inadequate temperature separation between warming conditions would be inconclusive.",
+    "invite": "Replicate the factorial contrast with calibrated melanopic irradiance, continuous skin temperatures, polysomnography, and time-resolved melatonin measurements."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"light\" AND TITLE_ABS:\"skin\" AND TITLE_ABS:\"warming\" AND TITLE_ABS:\"sleep\")",
+      "hits": 1,
+      "sample": [
+        "10841209"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"melanopic\" AND (TITLE_ABS:\"thermoregulation\" OR TITLE_ABS:\"sleep\" OR TITLE_ABS:\"onset\"))",
+      "hits": 58,
+      "sample": [
+        "42682270",
+        "42817288",
+        "41927975",
+        "42524168",
+        "42034818",
+        "42432199",
+        "42477415",
+        "42685789",
+        "41979096",
+        "42482769",
+        "42085108",
+        "40728371",
+        "41742059",
+        "40083068",
+        "36854795",
+        "39672888",
+        "41718158",
+        "41103615"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"melanopic\" AND (TITLE_ABS:\"thermoregulation\" AND TITLE_ABS:\"sleep\" AND TITLE_ABS:\"onset\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}

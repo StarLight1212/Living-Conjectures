@@ -1,0 +1,85 @@
+{
+  "schema": 2,
+  "id": "LC-0014",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sensory coding and perception",
+  "topic": "cardiosensory-gating",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0231"
+  ],
+  "sources": [
+    "31245848",
+    "23669535",
+    "12236336"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "cardiosensory gating",
+    "title": "Is cardiac gating shared between touch and nociception?",
+    "claim": "Within healthy adults, beat-specific baroreceptor engagement will jointly lower near-threshold touch detection and raise nociceptive reflex threshold, with both changes scaling with the same prestimulus heartbeat-evoked potential component after mechanical systole is individually timed.",
+    "stakes": "A common latent slope would support cross-modal cardiac gating, while dissociation would replace a unitary baroreceptor account with separate perceptual and spinal mechanisms.",
+    "gap": "These precedents measured touch and pain in separate experiments using nominal ECG delays. The proposed within-person covariance test distinguishes one baroreceptive gate from independent phase-locked sensory and nociceptive processes.",
+    "credit": "Motyka [1] found lower near-threshold finger-stimulus detection during systole than diastole in healthy adults. Wilkinson [2] found higher electrocutaneous pain thresholds around systole. Edwards [3] found higher nociceptive flexion-reflex thresholds during systole while intensity ratings remained unchanged, establishing a spinal-subjective dissociation that a shared-gate model must explain.",
+    "test": "Interleave near-threshold innocuous touch and nociceptive trials within participants while recording ECG, continuous arterial pressure, heartbeat-evoked potentials, detection, ratings, and reflexes. Assign each stimulus by its measured pressure-wave phase rather than a fixed R-wave delay. The unit is the participant, with beat-level hierarchical estimates. Compare a shared latent cardiac slope against modality-specific slopes. Match stimulus probability and intensity, model respiration and baseline pressure, and estimate all phase bins without selecting participants by an observed cardiac effect.",
+    "defeat": "A stable touch effect without reflex-threshold modulation, or the reverse, refutes the shared-gate prediction when phase coverage and measurement reliability are adequate. Null effects with weak heartbeat potentials, poor pressure timing, or threshold drift are merely inconclusive.",
+    "invite": "Provide simultaneous ECG, pressure, EEG, touch-detection, pain-rating, and nociceptive-reflex data with trial-level timing and no responder filtering."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"cardiac\" AND TITLE_ABS:\"touch\" AND TITLE_ABS:\"pain\" AND TITLE_ABS:\"gating\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"baroreceptor\" AND (TITLE_ABS:\"somatosensory\" OR TITLE_ABS:\"perception\"))",
+      "hits": 70,
+      "sample": [
+        "42723142",
+        "40444462",
+        "42658654",
+        "40786621",
+        "39383258",
+        "38623884",
+        "39356552",
+        "40582489",
+        "39586225",
+        "30418212",
+        "35395334",
+        "33577130",
+        "29595708",
+        "37775034",
+        "36294542",
+        "22514285",
+        "25038302",
+        "24931001"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"baroreceptor\" AND (TITLE_ABS:\"somatosensory\" AND TITLE_ABS:\"perception\"))",
+      "hits": 5,
+      "sample": [
+        "30418212",
+        "29595708",
+        "9251985",
+        "2699765",
+        "3524385"
+      ]
+    }
+  ]
+}

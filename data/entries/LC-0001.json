@@ -1,0 +1,103 @@
+{
+  "schema": 2,
+  "id": "LC-0001",
+  "revision": 2,
+  "field": "neuroscience",
+  "topic": "memory",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0111"
+  ],
+  "sources": [
+    "28957670",
+    "37572665",
+    "38547293"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "Founding edition"
+    },
+    {
+      "revision": 2,
+      "date": "2026-12-19",
+      "change": "Added an English search record and updated the public format."
+    }
+  ],
+  "en": {
+    "area": "Memory",
+    "title": "Which experience gets replayed tonight?",
+    "claim": "At equal waking replay frequency, input from medial entorhinal cortex to hippocampal CA1 during reward pauses biases which of two experiences returns in sleep.",
+    "stakes": "A long replay can describe more of a journey. Does the brain also mark one journey for later use, even if it was replayed no more often or more completely than another?",
+    "credit": "Yamamoto and Tonegawa [1] linked this projection to the extent of quiet waking replay. Zutshi and Buzsáki [2] showed that medial entorhinal input shapes ripple timing and assembly content. Yang and colleagues [3] explicitly proposed that waking sharp-wave ripples tag experiences for later replay.",
+    "gap": "The unresolved prediction is a change in the relative odds of replay for equally represented episodes. A competing account says that waking event count, coverage and decoding quality fully determine those odds.",
+    "test": "In mice, counterbalance which of two equally rewarded routes receives a transient reduction of entorhinal input during the reward pause. Include a time-shifted control. Train the route decoder on separate running data and blind the sleep scorer. Estimate the intervention-by-route change in sleep replay log odds per mouse. First verify equivalent waking counts, coverage, confidence and arousal by design. Do not select matched trials after the intervention.",
+    "defeat": "The targeted route should lose sleep replay share. If waking replay itself changes, the extra tagging claim remains unidentified. If waking exposure stays equivalent and the targeted route shows no meaningful loss, retire this version. A separate next-day route test determines whether selection matters for behavior.",
+    "invite": "Contribute paired waking and sleep recordings with independent route labels, including sessions with poor decoding. The first useful analysis is a blinded test of the count-and-coverage model."
+  },
+  "collection": "Founding questions",
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"entorhinal\" AND TITLE_ABS:\"ripple\" AND TITLE_ABS:\"replay\" AND TITLE_ABS:\"selection\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"hippocampal\" AND (TITLE_ABS:\"replay\" OR TITLE_ABS:\"content\"))",
+      "hits": 3913,
+      "sample": [
+        "42493550",
+        "43159492",
+        "43078099",
+        "43198639",
+        "42771687",
+        "42849450",
+        "40498602",
+        "43061918",
+        "41616770",
+        "42092183",
+        "42401577",
+        "41559063",
+        "42421585",
+        "41271694",
+        "41964401",
+        "43108941",
+        "42547206",
+        "41026141"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"hippocampal\" AND (TITLE_ABS:\"replay\" AND TITLE_ABS:\"content\"))",
+      "hits": 36,
+      "sample": [
+        "42493550",
+        "43198639",
+        "40498602",
+        "41616770",
+        "41271694",
+        "39883781",
+        "37804832",
+        "38547293",
+        "37347662",
+        "34450026",
+        "35040779",
+        "34570699",
+        "36572253",
+        "31427771",
+        "36512503",
+        "29266510",
+        "36034494",
+        "29867081"
+      ]
+    }
+  ]
+}

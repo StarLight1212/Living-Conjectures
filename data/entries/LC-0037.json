@@ -1,0 +1,78 @@
+{
+  "schema": 2,
+  "id": "LC-0037",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neurodegeneration, glia and myelin",
+  "topic": "astrocyte-metabolism",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0712"
+  ],
+  "sources": [
+    "35738259",
+    "39044253"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Astrocyte metabolism",
+    "title": "Does autophagic capacity determine whether ODC1 inhibition detoxifies astrocytes?",
+    "claim": "In amyloid-stressed astrocytes, ODC1 suppression will lower putrescine-derived ammonia, hydrogen peroxide and GABA only when LC3B-dependent flux remains sufficient to clear internalised amyloid and sustain urea-cycle throughput.",
+    "stakes": "This determines whether ODC1 is an autonomous toxicity node or merely a conditional branch downstream of astrocytic proteostasis capacity.",
+    "gap": "The closest studies manipulated ODC1 or autophagy separately. They cannot distinguish conditional detoxification from the rival model that ODC1 suppression remains beneficial regardless of amyloid-processing capacity.",
+    "credit": "Ju [1] established in cultured astrocytes and AD mice that ODC1 silencing redirects ornithine metabolism and reduces ammonia, peroxide and GABA. Kim [2] showed that LC3B-dependent astrocytic autophagy clears amyloid and accelerates urea-cycle and putrescine-degradation programmes, but did not test ODC1 under impaired flux.",
+    "test": "Use donor-balanced human astrocytes and an astrocyte-specific amyloid mouse model in a factorial comparison of intact versus reduced LC3B flux and control versus suppressed ODC1. Quantify single-cell amyloid retention, labelled-nitrogen transfer into urea, extracellular ammonia, putrescine, GABA and neuronal survival. Include rescue of autophagic flux, non-amyloid nitrogen controls and blinded analysis of all prespecified cells and animals rather than selecting responsive cultures. Use donors or animals as independent replicates and model nested observations.",
+    "defeat": "The conjecture is refuted if ODC1 suppression lowers extracellular ammonia and neuronal injury equally when LC3B flux is impaired. Reduced amyloid without corrected nitrogen products, or variable effects confined to one donor, would be inconclusive.",
+    "invite": "Share matched autophagic-flux, nitrogen-metabolite and viability data from ODC1 perturbations in amyloid-exposed human astrocytes."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ODC1\" AND TITLE_ABS:\"astrocyte\" AND TITLE_ABS:\"autophagy\" AND TITLE_ABS:\"ammonia\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"amyloid\" AND (TITLE_ABS:\"glial\" OR TITLE_ABS:\"nitrogen\" OR TITLE_ABS:\"metabolism\"))",
+      "hits": 10856,
+      "sample": [
+        "43052627",
+        "43140326",
+        "43183968",
+        "43001663",
+        "42884062",
+        "43183955",
+        "42292389",
+        "43150430",
+        "43027915",
+        "43001167",
+        "43078309",
+        "42835017",
+        "43185269",
+        "41688855",
+        "42909904",
+        "42443969",
+        "42794721",
+        "43184300"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"amyloid\" AND (TITLE_ABS:\"glial\" AND TITLE_ABS:\"nitrogen\" AND TITLE_ABS:\"metabolism\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}

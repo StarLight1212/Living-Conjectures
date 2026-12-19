@@ -1,0 +1,92 @@
+{
+  "schema": 2,
+  "id": "LC-0004",
+  "revision": 2,
+  "field": "neuroscience",
+  "topic": "psychiatry",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0611"
+  ],
+  "sources": [
+    "22676966",
+    "41667029",
+    "42304135"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "Founding edition"
+    },
+    {
+      "revision": 2,
+      "date": "2026-12-19",
+      "change": "Added an English search record and updated the public format."
+    }
+  ],
+  "en": {
+    "area": "Depression",
+    "title": "What predicts whether early relief lasts?",
+    "claim": "After ketamine treatment for resistant depression, first-night strengthening of slow oscillation–spindle coupling predicts symptom improvement retained at day 14 beyond the day-one response and total slow-wave activity.",
+    "stakes": "An early response and its persistence may have different predictors. An independently useful sleep measure would justify studying the biology of persistence separately from onset.",
+    "credit": "Duncan and colleagues [1] studied changes in slow waves and BDNF after ketamine. Mikutta and colleagues [2] reported reduced coupling in major depression. Hejazi and colleagues [3] found that early non-REM slow-wave changes after ketamine varied with response and age. Shared research programs or participant overlap must be checked before counting cohorts as replications.",
+    "gap": "Prediction of durability is the narrow claim. Sedation, more detectable spindles or simple regression to the mean could all suggest a relationship without any memory consolidation mechanism.",
+    "test": "Use baseline and first-night EEG with standardized day-one and day-14 depression scores. Lock an event-count-matched phase consistency measure. Predict day-14 severity using baseline and day-one severity, age, sleep efficiency, sedation, spindle density and slow-wave power. Add the coupling change and evaluate error in a held-out center. Include the full cohort, record intervening treatment and test specificity against a comparator arm where available.",
+    "defeat": "Retire the prediction if an independent cohort with reliable EEG rules out the prespecified reduction in prediction error. Equal gains in a comparator arm defeat treatment specificity. Even a positive result does not establish mediation or guide treatment.",
+    "invite": "Trial teams could first publish a data-availability matrix for paired EEG, medication history and follow-up. No identifiable clinical records should be posted."
+  },
+  "collection": "Founding questions",
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"ketamine\" AND TITLE_ABS:\"spindle\" AND TITLE_ABS:\"coupling\" AND TITLE_ABS:\"depression\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"depression\" AND (TITLE_ABS:\"spindle\" OR TITLE_ABS:\"coupling\"))",
+      "hits": 1731,
+      "sample": [
+        "43204097",
+        "41501160",
+        "42911024",
+        "42348373",
+        "42551593",
+        "42993314",
+        "42779404",
+        "43050743",
+        "43139236",
+        "43169931",
+        "42874811",
+        "43085715",
+        "42431853",
+        "42750142",
+        "42748867",
+        "43067272",
+        "42762242",
+        "42476965"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"depression\" AND (TITLE_ABS:\"spindle\" AND TITLE_ABS:\"coupling\"))",
+      "hits": 7,
+      "sample": [
+        "43204097",
+        "41501160",
+        "42348373",
+        "36451376",
+        "37382222",
+        "20406977",
+        "3401518"
+      ]
+    }
+  ]
+}

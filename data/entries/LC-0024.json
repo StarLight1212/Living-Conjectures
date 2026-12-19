@@ -1,0 +1,78 @@
+{
+  "schema": 2,
+  "id": "LC-0024",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sleep, memory and dreaming",
+  "topic": "sequential-consolidation",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0418"
+  ],
+  "sources": [
+    "35037060",
+    "25498222"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Sequential consolidation",
+    "title": "Does NREM-to-REM sequencing trade exemplar detail for transferable structure?",
+    "claim": "For overlapping probabilistic memories, a physiological NREM-to-REM cycle will increase transfer of the shared latent rule while modestly reducing item-specific detail, whereas REM-to-NREM sleep will preserve exemplars without comparable rule transfer.",
+    "stakes": "The result would distinguish sequential abstraction from independent stage benefits and determine whether apparent consolidation gains conceal a structured loss of episodic detail.",
+    "gap": "The closest sequence test measured perceptual threshold, not shared-rule transfer versus exemplar loss, and diagnosis covaried with naturally occurring order. Independent-stage and sequential-transformation models therefore remained separable.",
+    "credit": "Strauss [1] found that spindle measures predicted visual perceptual consolidation only in NREM-to-REM naps among people with central hypersomnolence, but sequence was largely between-person. McDevitt [2] showed that REM-containing naps rescued human perceptual learning from retroactive interference, without directly testing stage order or abstraction.",
+    "test": "Use a within-participant probabilistic category task containing trained exemplars, novel transfer items, and matched arbitrary exceptions. Compare naturally occurring NREM-to-REM and REM-to-NREM naps only where the same participant contributes both orders, matched on total sleep and baseline learning. Units are participants and items. Primary endpoints are preregistered transfer accuracy and exception memory. Model order jointly with stage duration, diagnosis, and spindle burden, using held-out item sets and blinded scoring.",
+    "defeat": "The conjecture fails if order has no reproducible differential effect on transfer versus exception memory despite balanced within-person sequences. Too few order-switching participants or unequal pre-sleep rule knowledge would be inconclusive.",
+    "invite": "Replicate with order-switching nap datasets that retain item-level responses, hypnograms, diagnoses, and excluded-session reasons."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"NREM\" AND TITLE_ABS:\"REM\" AND TITLE_ABS:\"sequence\" AND TITLE_ABS:\"abstraction\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"stages\" OR TITLE_ABS:\"rule\" OR TITLE_ABS:\"transfer\"))",
+      "hits": 10482,
+      "sample": [
+        "42978586",
+        "42824013",
+        "43056704",
+        "42356659",
+        "43102855",
+        "43185527",
+        "42964354",
+        "42711831",
+        "42967379",
+        "43138657",
+        "43092621",
+        "42780510",
+        "42090911",
+        "42414408",
+        "43035853",
+        "42739295",
+        "41774628",
+        "43128374"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"stages\" AND TITLE_ABS:\"rule\" AND TITLE_ABS:\"transfer\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}

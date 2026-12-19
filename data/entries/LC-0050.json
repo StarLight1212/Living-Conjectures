@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "id": "LC-0050",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Neuromodulation and rehabilitation",
+  "topic": "stroke-sensory-rehabilitation",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0933"
+  ],
+  "sources": [
+    "40598460",
+    "30728310",
+    "33971912"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Stroke sensory rehabilitation",
+    "title": "Should proprioceptive feedback scale with measured uncertainty after stroke?",
+    "claim": "Among chronic stroke survivors retaining measurable position sense, feedback scaled to trialwise proprioceptive uncertainty will improve untrained reach accuracy and retention more than fixed multisensory feedback of identical duration and salience.",
+    "stakes": "This would determine whether personalization should target sensory estimation noise rather than simply adding modalities, while identifying severe sensory loss as a boundary rather than a treatment indication.",
+    "gap": "Prior studies changed modality bundles or correlated baseline integrity with response. None compared uncertainty-scaled and yoked feedback while holding sensory quantity constant against the rival attention and salience explanation.",
+    "credit": "Lu [1] found greater impairment gains after contingent multisensory BCI than motor imagery alone but did not isolate proprioceptive dose. Ingemanson [2] showed baseline somatosensory integrity explained heterogeneous hand gains after robotic therapy. Yeh [3] improved wrist position thresholds with nonvisual vibrotactile training, while transfer to untrained movement remained uncertain.",
+    "test": "Randomize participants after a blinded robotic position-sense assessment to uncertainty-scaled feedback or yoked fixed feedback matched for modality counts, duration, intensity distribution, task practice, and therapist contact. The participant is the primary unit. Primary endpoints are retained error on an untrained three-dimensional reach and real-world arm-use asymmetry. Stratify prospectively by sensory integrity, analyse intention-to-treat, and keep assessors unaware of assignment. Direct proprioceptive thresholds must be reported separately from motor outcomes.",
+    "defeat": "The conjecture is defeated if uncertainty scaling offers no retained transfer advantage despite verified dose separation, or benefits equally appear in yoked feedback. Failure to estimate uncertainty reliably would invalidate the manipulation and remain inconclusive.",
+    "invite": "Replicate with trial-level position estimates, complete randomized assignments, untrained tasks, and outcomes stratified by prespecified sensory-integrity bands."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"stroke\" AND TITLE_ABS:\"uncertainty\" AND TITLE_ABS:\"proprioceptive\" AND TITLE_ABS:\"feedback\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"adaptive\" AND (TITLE_ABS:\"sensory\" OR TITLE_ABS:\"rehabilitation\" OR TITLE_ABS:\"stroke\"))",
+      "hits": 9335,
+      "sample": [
+        "43101455",
+        "43123910",
+        "42905581",
+        "42855477",
+        "42908918",
+        "43010057",
+        "43010972",
+        "42967999",
+        "42694671",
+        "41967694",
+        "43186084",
+        "42158453",
+        "42507303",
+        "42904331",
+        "43192104",
+        "42472447",
+        "42381640",
+        "42963588"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"adaptive\" AND (TITLE_ABS:\"sensory\" AND TITLE_ABS:\"rehabilitation\" AND TITLE_ABS:\"stroke\"))",
+      "hits": 33,
+      "sample": [
+        "43101455",
+        "42905581",
+        "42908918",
+        "43010972",
+        "42694671",
+        "41967694",
+        "43186084",
+        "42158453",
+        "42072233",
+        "41337106",
+        "42613619",
+        "42212280",
+        "41634108",
+        "41729858",
+        "41525550",
+        "39525858",
+        "43045285",
+        "37518934"
+      ]
+    }
+  ]
+}

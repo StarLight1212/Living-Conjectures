@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "id": "LC-0018",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Insomnia, arousal and circadian biology",
+  "topic": "sleep-onset-perception",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0316"
+  ],
+  "sources": [
+    "30897458",
+    "27250816",
+    "33870171"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "sleep onset perception",
+    "title": "Does interruption clustering reset perceived sleep onset more than interruption count?",
+    "claim": "For equal N2 duration and equal interruption count, temporally clustered early interruptions will produce longer perceived sleep-onset latency than evenly spaced interruptions because each cluster resets accumulated evidence for continuous sleep rather than merely increasing fragmentation.",
+    "stakes": "This tests whether temporal pattern, not fragmentation quantity, explains conflicting misperception findings and determines whether sleep onset is inferred through history-dependent evidence accumulation.",
+    "gap": "Prior analyses were observational and summarized bouts or transitions. They did not hold interruption count, total wake, N2 amount, and elapsed time constant while contrasting clustered with evenly distributed interruption histories.",
+    "credit": "Hermans [1] modelled insomnia reports as requiring longer uninterrupted early-sleep bouts than controls. Saline [2] found conventional fragmentation did not explain latency or total-sleep misperception in large clinical polysomnography samples. Hermans [3] linked residual onset error to daytime time estimation after accounting for bout length.",
+    "test": "Use a randomized within-person comparison in adults with insomnia and good sleepers. Deliver the same number and cumulative duration of low-intensity auditory interruptions during early N2, arranged either in preregistered clusters or evenly across matched windows. Use hierarchical inference with nights nested within participants. Match objective N2, total wake, clock time, and stimulus energy. Obtain blinded morning onset estimates and intermittent confidence ratings. Analyse every randomized night and compare an evidence-reset model against count-only and longest-bout models under held-out validation.",
+    "defeat": "The reset account is refuted if clustered and even schedules yield equivalent perceived latency within a prespecified practically meaningful bound and count-only models predict equally well. Poor awakening control or unequal N2 exposure would make the result inconclusive.",
+    "invite": "Replicate with identical interruption totals and publish trial-level schedules, objective staging, onset estimates, and exclusions before unblinding."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"clustered\" AND TITLE_ABS:\"sleep\" AND TITLE_ABS:\"interruptions\" AND TITLE_ABS:\"perception\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"onset\" OR TITLE_ABS:\"fragmentation\" OR TITLE_ABS:\"insomnia\"))",
+      "hits": 41194,
+      "sample": [
+        "43204266",
+        "42663413",
+        "42263407",
+        "42616481",
+        "43166210",
+        "43047327",
+        "43111497",
+        "43076090",
+        "42984666",
+        "42770868",
+        "43166228",
+        "42870755",
+        "43041085",
+        "42376372",
+        "43196104",
+        "42741430",
+        "42574298",
+        "43015664"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"onset\" AND TITLE_ABS:\"fragmentation\" AND TITLE_ABS:\"insomnia\"))",
+      "hits": 92,
+      "sample": [
+        "43204266",
+        "42663413",
+        "42263407",
+        "42616481",
+        "43166210",
+        "42770868",
+        "42376372",
+        "42741430",
+        "42129862",
+        "41863735",
+        "42741696",
+        "41967971",
+        "41679776",
+        "42474690",
+        "41969977",
+        "42200969",
+        "42568955",
+        "40471077"
+      ]
+    }
+  ]
+}

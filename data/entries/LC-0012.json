@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "LC-0012",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sensory coding and perception",
+  "topic": "visuomotor-coding",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [
+    "Q0212"
+  ],
+  "sources": [
+    "28602353",
+    "34610298",
+    "22681686",
+    "36821437"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "visuomotor coding",
+    "title": "Do V1 mismatch neurons track reversible action consequences?",
+    "claim": "After mice learn one locomotion-to-flow mapping, V1 mismatch-responsive neurons will respond more strongly to identical visual halts during closed-loop action than yoked replay and will reverse response polarity when the action-outcome mapping is reversed, independent of speed preference.",
+    "stakes": "A reversal would distinguish learned causal prediction errors from locomotor gain plus visual feature selectivity, changing how sensorimotor signals in early visual cortex are interpreted.",
+    "gap": "The closest studies compared coupling or replay but did not reverse the causal mapping while preserving halt kinematics. Feature-selective convergence predicts stable polarity, whereas an action-outcome model predicts remapping.",
+    "credit": "Attinger [1] showed that developmental visuomotor coupling shapes mouse V1 mismatch responses. Muzzu [2] reproduced stop responses with uncoupled gratings and linked them to orientation, slow-speed preference, and running. Keller [3] established locomotion-related mismatch activity in layer 2/3 during virtual navigation, without reversing the learned action consequence. Vasilevskaya [4] found that experience-dependent coupling enhanced mismatch beyond locomotion gain, directly challenging the feature-only interpretation.",
+    "test": "Record the same identified V1 units across acquisition and reversal of two opposing locomotion-to-flow mappings. Compare identical halts during active closed loop, temporally yoked passive replay, and running with independently varied flow speed. Estimate effects per neuron with inference across animals. Primary endpoints are within-neuron active-minus-replay response and polarity reversal. Predefine visually responsive units before testing and retain all tracked units to prevent mismatch-cell selection bias.",
+    "defeat": "The conjecture is refuted if active-minus-replay responses retain their original sign after verified behavioural remapping while speed and orientation models explain them. Failed learning, unstable unit tracking, or weak visual responses would be inconclusive rather than supportive.",
+    "invite": "Share longitudinal closed-loop V1 recordings with mapping reversals, including all tracked units, running traces, and replay trials."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"visuomotor\" AND TITLE_ABS:\"mismatch\" AND TITLE_ABS:\"mapping\" AND TITLE_ABS:\"reversal\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"visual\" AND (TITLE_ABS:\"cortex\" OR TITLE_ABS:\"sensorimotor\" OR TITLE_ABS:\"prediction\"))",
+      "hits": 60438,
+      "sample": [
+        "43069014",
+        "42780841",
+        "42996720",
+        "42623255",
+        "43088371",
+        "42905818",
+        "42115156",
+        "42994995",
+        "42828285",
+        "43153702",
+        "42207826",
+        "41386385",
+        "43079064",
+        "43139919",
+        "43202586",
+        "42350816",
+        "42621252",
+        "42918433"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"visual\" AND (TITLE_ABS:\"cortex\" AND TITLE_ABS:\"sensorimotor\" AND TITLE_ABS:\"prediction\"))",
+      "hits": 45,
+      "sample": [
+        "42780841",
+        "41811439",
+        "41423164",
+        "39928393",
+        "41903484",
+        "40524122",
+        "40554032",
+        "41081236",
+        "39542067",
+        "42081801",
+        "40091046",
+        "41037312",
+        "37285281",
+        "42935715",
+        "37929971",
+        "38267261",
+        "36845423",
+        "37632142"
+      ]
+    }
+  ]
+}

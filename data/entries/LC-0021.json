@@ -1,0 +1,101 @@
+{
+  "schema": 2,
+  "id": "LC-0021",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Insomnia, arousal and circadian biology",
+  "topic": "circadian-feeding",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [],
+  "sources": [
+    "28578930",
+    "34017207",
+    "32932677"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "circadian feeding",
+    "title": "Does peripheral clock misalignment destabilize sleep despite an unchanged melatonin phase?",
+    "claim": "Repeated late meals that delay glucose, adipose, or temperature rhythms without shifting melatonin will increase second-half sleep instability in proportion to central-peripheral phase separation, rather than through meal proximity or caloric load alone.",
+    "stakes": "This would determine whether internal circadian misalignment is a sleep-disrupting mechanism or merely a metabolic correlate with no independent effect on nocturnal stability.",
+    "gap": "Closest experiments demonstrate selective peripheral phase shifts or acute EEG redistribution, but none relate measured central-peripheral phase separation after repeated meal timing to event-level nocturnal instability against meal-proximity and postprandial rivals.",
+    "credit": "Wehrens [1] delayed meals and shifted glucose and adipose rhythms without changing melatonin or actigraphic sleep. Duan [2] found late dinner redistributed EEG power but not conventional sleep stages in a crossover study. Ogata [3] found breakfast omission delayed core-temperature phase while leaving melatonin timing unchanged.",
+    "test": "Randomize healthy adults to six days of early or late isocaloric meals in crossover order while fixing sleep opportunity and light exposure. The unit is a participant-period. Measure melatonin phase, continuous temperature, glucose rhythm, and overnight polysomnography on a meal-free standardized assessment night. Primary endpoint is second-half transition and microarousal rate. Test whether phase separation mediates the condition effect. Retain all randomized periods and use first-half sleep and central-phase shift as prespecified negative controls.",
+    "defeat": "The conjecture is refuted if late meals create verified peripheral-central separation without increasing second-half instability, or if instability follows only immediate meal proximity. Failure to shift any peripheral marker would make the experiment inconclusive.",
+    "invite": "Contribute controlled meal-timing datasets containing melatonin, metabolic or temperature phase markers, and full-night transition-level polysomnography."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"meal\" AND TITLE_ABS:\"timing\" AND TITLE_ABS:\"sleep\" AND TITLE_ABS:\"instability\")",
+      "hits": 4,
+      "sample": [
+        "42796993",
+        "42818620",
+        "40443246",
+        "27084394"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"peripheral\" AND (TITLE_ABS:\"circadian\" OR TITLE_ABS:\"misalignment\" OR TITLE_ABS:\"sleep\"))",
+      "hits": 8751,
+      "sample": [
+        "42677033",
+        "42845034",
+        "43160501",
+        "43049879",
+        "42980097",
+        "42799063",
+        "42891900",
+        "42927053",
+        "42842099",
+        "42789949",
+        "42883720",
+        "43187294",
+        "42440614",
+        "42974680",
+        "42605248",
+        "43075705",
+        "41898712",
+        "42641586"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"peripheral\" AND (TITLE_ABS:\"circadian\" AND TITLE_ABS:\"misalignment\" AND TITLE_ABS:\"sleep\"))",
+      "hits": 83,
+      "sample": [
+        "42677033",
+        "42845034",
+        "43160501",
+        "43049879",
+        "42980097",
+        "42799063",
+        "42891900",
+        "42842099",
+        "42789949",
+        "42883720",
+        "42440614",
+        "42605248",
+        "43075705",
+        "41898712",
+        "42572353",
+        "43163124",
+        "41191124",
+        "41262572"
+      ]
+    }
+  ]
+}

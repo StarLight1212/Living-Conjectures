@@ -1,0 +1,77 @@
+{
+  "schema": 2,
+  "id": "LC-0026",
+  "revision": 1,
+  "field": "neuroscience",
+  "collection": "Sleep, memory and dreaming",
+  "topic": "dream-cognition",
+  "status": "open",
+  "review": "editorial",
+  "updated": "2026-12-19",
+  "origins": [],
+  "sources": [
+    "37188795",
+    "41659884",
+    "34878849"
+  ],
+  "contributors": [
+    "Living Conjectures"
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "date": "2026-12-19",
+      "change": "First English release."
+    }
+  ],
+  "en": {
+    "area": "Dream cognition",
+    "title": "Do dream reports of shared structure predict transfer to new problems?",
+    "claim": "When an unsolved problem is cued during sleep, better next-day transfer will be predicted when dream reports contain a structural relation shared with a novel problem, not merely the original theme, imagery, or emotional tone.",
+    "stakes": "This would distinguish dreams as generators of transferable relational models from dreams as epiphenomenal markers of cue exposure or broad associative activation.",
+    "gap": "Existing studies tested theme incorporation or solving the original puzzle. They did not preregister structural analogy coding or require transfer to superficially different problems, leaving cue exposure as a rival explanation. This is a prediction about reported content. The comparison cannot by itself establish that dreaming caused transfer.",
+    "credit": "Haar Horowitz [1] found that targeted N1 dream incubation increased theme-related creativity and semantic distance. Konkoly [2] showed REM cues increased puzzle-related dreaming, with puzzle solving improved only in a post hoc dream-responsive subgroup. Lacaux [3] found brief N1 sleep increased discovery of a hidden mathematical rule, with the benefit disappearing after deeper sleep.",
+    "test": "Present participants with unsolved source problems, then cue half during verified N1 or REM sleep and collect immediate reports. Independent blinded coders, using a frozen rubric, classify structural relations separately from surface themes. The unit is the source-to-transfer problem pair nested within participant. Primary endpoint is accuracy on novel isomorphic problems, compared among structure-containing, theme-only, cued-without-incorporation, uncued-sleep, and awake-cue controls. Preregister all mappings and score every report, including null recall.",
+    "defeat": "The conjecture is refuted if theme-only incorporation predicts transfer as strongly as structural content, or if structural content adds no out-of-sample prediction beyond cue exposure. Sparse dream recall alone would make the test inconclusive.",
+    "invite": "Contribute timestamped dream reports, cue logs, blinded structure codes, and preregistered source-to-transfer problem mappings for replication."
+  },
+  "searches": [
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"dream\" AND TITLE_ABS:\"structural\" AND TITLE_ABS:\"analogy\" AND TITLE_ABS:\"insight\")",
+      "hits": 0,
+      "sample": []
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"incubation\" OR TITLE_ABS:\"creative\" OR TITLE_ABS:\"transfer\"))",
+      "hits": 1364,
+      "sample": [
+        "42236577",
+        "42169155",
+        "42938591",
+        "43076439",
+        "43108941",
+        "41659884",
+        "42824013",
+        "43204216",
+        "42978586",
+        "41950122",
+        "42660174",
+        "43201323",
+        "42422173",
+        "42535498",
+        "42756126",
+        "42980074",
+        "42920418",
+        "43092621"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "query": "SRC:MED AND (TITLE_ABS:\"sleep\" AND (TITLE_ABS:\"incubation\" AND TITLE_ABS:\"creative\" AND TITLE_ABS:\"transfer\"))",
+      "hits": 0,
+      "sample": []
+    }
+  ]
+}
