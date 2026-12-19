@@ -1,4 +1,4 @@
-# Living Conjectures
+![Living Conjectures](assets/cover.jpg)
 
 **Neuroscience · 56 open conjectures · 170 references · v0.2.0**
 
@@ -13,6 +13,10 @@ Living Conjectures collects questions where two explanations predict different o
 ## Six founding conjectures
 
 The first six entries share a question. When two measurements look the same on average, what can their timing reveal? See pages 8–13 of the English edition.
+
+![Two paths of light meet a human profile](assets/memory.jpg)
+
+*Memory replay · Which experience returns?*
 
 ### [LC-0001　Which memory returns in sleep?](docs/read/LC-0001.md)
 
@@ -31,6 +35,10 @@ After a light shift, behavior may settle into the new schedule while astrocyte c
 At comparable vascular pulsation, keeping noradrenergic peaks apart from spindle-rich sleep intervals should protect memory while preserving net solute clearance.
 
 **What would overturn it?** A verified timing shift that fails to protect memory, or improves it only at a reproducible cost to clearance beyond the agreed margin, defeats the joint prediction. Fluid motion alone cannot establish clearance.
+
+![A vermilion moon above waves inspired by sleep spindles](assets/sleep.jpg)
+
+*Sleep rhythms · What can one night reveal?*
 
 ### [LC-0004　Does the first night predict relief two weeks later?](docs/read/LC-0004.md)
 
@@ -78,3 +86,5 @@ Download the repository and open `docs/index.html` to search offline by author, 
 [JSON](docs/catalog.json) · [BibTeX](docs/references.bib) · [Citation](CITATION.cff) · [Selection criteria](SELECTION.md) · [Contributing](CONTRIBUTING.md) · [Governance](GOVERNANCE.md) · [Maintenance](MAINTENANCE.md) · [Changes](CHANGELOG.md)
 
 Independent project. [MIT for code and CC BY 4.0 for original editorial content](RIGHTS.md). Do not use these proposals to guide medical care.
+
+*The AI-generated illustrations are conceptual. They depict no experimental data.*
